@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-lap-clock",
+  "version": "0.1.0",
+  "description": "Run a reversible local elapsed-time stopwatch and record lap splits for fictional club event timing.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lap-clock.css",
+    "lap-clock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "lap-clock"
+  }
+}
