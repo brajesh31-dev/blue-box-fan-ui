@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-kit-check",
+  "version": "0.1.0",
+  "description": "Check a fictional club kit inventory before a match and export the checked list.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "kit-check.css",
+    "kit-check.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "kit-check"
+  }
+}
