@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-serve-draw",
+  "version": "0.1.0",
+  "description": "Arrange a fair coin draw for fictional starting sides, keeping a reversible draw log.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "serve-draw.css",
+    "serve-draw.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "serve-draw"
+  }
+}
