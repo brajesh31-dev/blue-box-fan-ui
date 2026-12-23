@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-practice-calendar",
+  "version": "0.1.0",
+  "description": "Book fictional club sessions in a weekly grid, detecting duplicate slot reservations and allowing removal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "practice-calendar.css",
+    "practice-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "practice-calendar"
+  }
+}
