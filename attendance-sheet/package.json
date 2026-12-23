@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-attendance-sheet",
+  "version": "0.1.0",
+  "description": "Cycle each fictional club member between unmarked, present and absent, with totals and a CSV export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "attendance-sheet.css",
+    "attendance-sheet.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "attendance-sheet"
+  }
+}
