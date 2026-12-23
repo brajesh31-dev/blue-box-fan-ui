@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-court-positions",
+  "version": "0.1.0",
+  "description": "Choose a model player and move their marker among nine labeled court cells; prevent marker overlap.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "court-positions.css",
+    "court-positions.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "court-positions"
+  }
+}
