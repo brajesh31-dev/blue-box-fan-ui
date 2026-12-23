@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-notice-board",
+  "version": "0.1.0",
+  "description": "Post and search fictional student club notices, pin important items, and remove them with undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "notice-board.css",
+    "notice-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "notice-board"
+  }
+}
