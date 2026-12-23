@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-jersey-studio",
+  "version": "0.1.0",
+  "description": "Personalize a fictional team jersey preview by color and number, then export the actual design.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "jersey-studio.css",
+    "jersey-studio.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "jersey-studio"
+  }
+}
