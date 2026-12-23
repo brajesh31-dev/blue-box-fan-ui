@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-gym-allocation",
+  "version": "0.1.0",
+  "description": "Allocate two model clubs across six court blocks with a limited block allowance and release blocks by clicking.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gym-allocation.css",
+    "gym-allocation.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "gym-allocation"
+  }
+}
