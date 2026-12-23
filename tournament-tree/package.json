@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-tournament-tree",
+  "version": "0.1.0",
+  "description": "Choose semifinal winners and then the fictional final champion; resetting a semifinal invalidates its downstream result.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tournament-tree.css",
+    "tournament-tree.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "tournament-tree"
+  }
+}
