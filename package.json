@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/blue-box-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional school sports components inspired by Blue Box, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "badminton-score",
+    "basketball-scorebook",
+    "serve-draw",
+    "line-call",
+    "practice-calendar",
+    "kit-check",
+    "locker-label",
+    "tournament-tree",
+    "doubles-pairing",
+    "school-bell",
+    "court-positions",
+    "shot-chart",
+    "lap-clock",
+    "rally-sequence",
+    "shot-tally",
+    "event-ticket",
+    "goal-notebook",
+    "attendance-sheet",
+    "gym-allocation",
+    "shuttle-stock",
+    "jersey-studio",
+    "match-comparison",
+    "photo-layout",
+    "club-poster",
+    "notice-board"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "school-sports",
+    "badminton",
+    "basketball",
+    "accessibility"
+  ]
+}
