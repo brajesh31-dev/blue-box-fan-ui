@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-shuttle-stock",
+  "version": "0.1.0",
+  "description": "Manage sample shuttle stock as full tubes and loose units, with exact totals and stock limits.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shuttle-stock.css",
+    "shuttle-stock.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "shuttle-stock"
+  }
+}
