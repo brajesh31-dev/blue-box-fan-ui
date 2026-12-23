@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-match-comparison",
+  "version": "0.1.0",
+  "description": "Compare two fictional team score sequences side by side, with cumulative points and actual point differential.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "match-comparison.css",
+    "match-comparison.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "match-comparison"
+  }
+}
