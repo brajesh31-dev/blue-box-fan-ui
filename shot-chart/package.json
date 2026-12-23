@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-shot-chart",
+  "version": "0.1.0",
+  "description": "Plot fictional made and missed basketball attempts into court zones; calculate zone totals and export the attempt data.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shot-chart.css",
+    "shot-chart.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "shot-chart"
+  }
+}
