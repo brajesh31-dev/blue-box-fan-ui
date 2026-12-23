@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-badminton-score",
+  "version": "0.1.0",
+  "description": "Record a fictional simplified 21-point badminton game with deuce, 30-point cap and reversible scorekeeping.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "badminton-score.css",
+    "badminton-score.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "badminton-score"
+  }
+}
