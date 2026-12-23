@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/bluebox-event-ticket",
+  "version": "0.1.0",
+  "description": "Customize a fictional school sports event admission ticket and download its print-ready SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "event-ticket.css",
+    "event-ticket.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
+    "directory": "event-ticket"
+  }
+}
