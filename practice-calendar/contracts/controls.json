@@ -1,0 +1,77 @@
+{
+  "component": "practice-calendar",
+  "controls": [
+    {
+      "id": "day",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Mon",
+          "label": "Mon",
+          "selected": false
+        },
+        {
+          "value": "Tue",
+          "label": "Tue",
+          "selected": false
+        },
+        {
+          "value": "Wed",
+          "label": "Wed",
+          "selected": false
+        },
+        {
+          "value": "Thu",
+          "label": "Thu",
+          "selected": false
+        },
+        {
+          "value": "Fri",
+          "label": "Fri",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "slot",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Morning",
+          "label": "Morning",
+          "selected": false
+        },
+        {
+          "value": "Afternoon",
+          "label": "Afternoon",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Badminton",
+          "label": "Badminton",
+          "selected": false
+        },
+        {
+          "value": "Basketball",
+          "label": "Basketball",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "tag": "button",
+      "attributes": {},
+      "label": "Book session"
+    }
+  ]
+}
