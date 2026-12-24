@@ -1,0 +1,27 @@
+{
+  "component": "school-bell",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "clock",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "day",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
