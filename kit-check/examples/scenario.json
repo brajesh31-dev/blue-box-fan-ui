@@ -1,0 +1,15 @@
+{
+  "component": "kit-check",
+  "title": "Kit Check",
+  "description": "Check Racket and read 1/5 CHECKED. Export checks Racket true; uncheck all returns zero. Check all gives five.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Racket"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/5 CHECKED"
+  }
+}
