@@ -1,0 +1,32 @@
+{
+  "component": "photo-layout",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "frame",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "border",
+      "tag": "rect",
+      "attributes": {}
+    },
+    {
+      "id": "caption",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
