@@ -1,0 +1,16 @@
+{
+  "component": "event-ticket",
+  "controlDefaults": {
+    "title": {
+      "value": "Gym Festival",
+      "maxlength": "16"
+    },
+    "day": {
+      "type": "date",
+      "value": "2026-12-23"
+    },
+    "row": {},
+    "export": {}
+  },
+  "stateDescription": "Title, date and row update plain SVG text; no unique token or validation against real seats. Export serializes exact local ticket artwork."
+}
