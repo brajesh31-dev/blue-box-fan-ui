@@ -1,0 +1,27 @@
+{
+  "component": "lap-clock",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "clock",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "laps",
+      "tag": "ol",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
