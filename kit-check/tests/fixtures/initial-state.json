@@ -1,0 +1,9 @@
+{
+  "component": "kit-check",
+  "controlDefaults": {
+    "all": {},
+    "clear": {},
+    "export": {}
+  },
+  "stateDescription": "Five fixed item names form a set of selected values. Check all replaces set; Uncheck all clears it. Export contains ordered fixed item names and per-item checked booleans."
+}
