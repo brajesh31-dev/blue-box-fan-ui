@@ -1,0 +1,9 @@
+{
+  "component": "shot-chart",
+  "controlDefaults": {
+    "kind": {},
+    "undo": {},
+    "save": {}
+  },
+  "stateDescription": "Attempt history stores one of six fixed zones and current Made/Missed selection. Zone counters and overall rate derive from array; undo removes last attempt."
+}
