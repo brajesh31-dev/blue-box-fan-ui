@@ -1,0 +1,21 @@
+{
+  "component": "jersey-studio",
+  "title": "Jersey Studio",
+  "description": "Set number24 and navy color; number displays24, shirt fill #153451; export contains24.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#num",
+      "value": "24"
+    },
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "#153451"
+    }
+  ],
+  "expected": {
+    "selector": "#number",
+    "text": "24"
+  }
+}
