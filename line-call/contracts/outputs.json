@@ -1,0 +1,27 @@
+{
+  "component": "line-call",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "dot",
+      "tag": "circle",
+      "attributes": {}
+    },
+    {
+      "id": "call",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
