@@ -1,0 +1,21 @@
+{
+  "component": "photo-layout",
+  "title": "Photo Layout",
+  "description": "Set caption Gym friends and Lilac, observe text Gym friends and border fill #76557b. Download includes caption.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#text",
+      "value": "Gym friends"
+    },
+    {
+      "kind": "value",
+      "selector": "#color",
+      "value": "#76557b"
+    }
+  ],
+  "expected": {
+    "selector": "#caption",
+    "text": "Gym friends"
+  }
+}
