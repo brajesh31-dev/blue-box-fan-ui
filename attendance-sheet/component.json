@@ -1,0 +1,17 @@
+{
+  "slug": "attendance-sheet",
+  "title": "Attendance Sheet",
+  "category": "Club planning",
+  "description": "Cycle each fictional club member between unmarked, present and absent, with totals and a CSV export.",
+  "package": "@brajesh31-dev/bluebox-attendance-sheet",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "attendance-sheet.css",
+  "script": "attendance-sheet.js",
+  "art": "assets/attendance-sheet.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
