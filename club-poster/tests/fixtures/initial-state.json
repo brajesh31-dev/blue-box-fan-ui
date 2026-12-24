@@ -1,0 +1,16 @@
+{
+  "component": "club-poster",
+  "controlDefaults": {
+    "title": {
+      "maxlength": "45",
+      "value": "Friendly match"
+    },
+    "message": {
+      "maxlength": "160"
+    },
+    "align": {},
+    "accent": {},
+    "save": {}
+  },
+  "stateDescription": "Title, message, alignment and accent drive plain text and CSS. Export JSON includes title/body/align/accent exactly as current form values."
+}
