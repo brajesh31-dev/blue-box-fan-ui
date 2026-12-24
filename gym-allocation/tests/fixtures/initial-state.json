@@ -1,0 +1,8 @@
+{
+  "component": "gym-allocation",
+  "controlDefaults": {
+    "club": {},
+    "reset": {}
+  },
+  "stateDescription": "Six blocks start empty; selected club can occupy at most three of six. Clicking occupied block releases it regardless of current club selection."
+}
