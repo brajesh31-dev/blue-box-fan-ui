@@ -1,0 +1,15 @@
+{
+  "component": "school-bell",
+  "title": "School Bell",
+  "description": "Baseline 09:15 is Class 1; Next jumps to 09:20 and Break. Set 15:00 to see OFF TIMETABLE and disabled next.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#next"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "Break"
+  }
+}
