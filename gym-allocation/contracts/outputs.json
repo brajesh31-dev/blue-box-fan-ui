@@ -1,0 +1,27 @@
+{
+  "component": "gym-allocation",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "floor",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "available",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
