@@ -1,0 +1,29 @@
+{
+  "component": "shuttle-stock",
+  "controls": [
+    {
+      "id": "tube",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add tube (+12)"
+    },
+    {
+      "id": "use",
+      "tag": "button",
+      "attributes": {},
+      "label": "Remove shuttle (−1)"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo change"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset sample"
+    }
+  ]
+}
