@@ -1,0 +1,65 @@
+{
+  "component": "club-poster",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "45",
+        "value": "Friendly match"
+      }
+    },
+    {
+      "id": "message",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "160"
+      }
+    },
+    {
+      "id": "align",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "left",
+          "label": "left",
+          "selected": false
+        },
+        {
+          "value": "center",
+          "label": "center",
+          "selected": false
+        },
+        {
+          "value": "right",
+          "label": "right",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "accent",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#216a9e",
+          "label": "Blue",
+          "selected": false
+        },
+        {
+          "value": "#783f62",
+          "label": "Plum",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download settings"
+    }
+  ]
+}
