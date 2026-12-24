@@ -1,0 +1,23 @@
+{
+  "component": "shuttle-stock",
+  "title": "Shuttle Stock",
+  "description": "Add tube to37; use one to36, three tubes zero loose; Undo restores37 and one loose. Reset returns25.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#tube"
+    },
+    {
+      "kind": "click",
+      "selector": "#use"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#total",
+    "text": "37 shuttles"
+  }
+}
