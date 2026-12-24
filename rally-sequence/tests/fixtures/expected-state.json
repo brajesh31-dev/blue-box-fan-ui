@@ -1,0 +1,5 @@
+{
+  "component": "rally-sequence",
+  "selector": "#rally li:nth-child(2)",
+  "text": "Visitor · Drop"
+}
