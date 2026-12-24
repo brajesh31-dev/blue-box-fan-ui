@@ -1,0 +1,10 @@
+{
+  "component": "practice-calendar",
+  "controlDefaults": {
+    "day": {},
+    "slot": {},
+    "club": {},
+    "book": {}
+  },
+  "stateDescription": "Map keys combine five weekdays and two time slots, giving ten possible slots. Booking occupied key is rejected; occupied slot buttons remove only that entry."
+}
