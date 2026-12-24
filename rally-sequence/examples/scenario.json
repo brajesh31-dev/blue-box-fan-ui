@@ -1,0 +1,19 @@
+{
+  "component": "rally-sequence",
+  "title": "Rally Sequence",
+  "description": "Choose Clear then Drop; second row says Visitor · Drop. Undo leaves a single Taiki · Clear; export reflects remaining array.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Clear"
+    },
+    {
+      "kind": "named",
+      "selector": "Drop"
+    }
+  ],
+  "expected": {
+    "selector": "#rally li:nth-child(2)",
+    "text": "Visitor · Drop"
+  }
+}
