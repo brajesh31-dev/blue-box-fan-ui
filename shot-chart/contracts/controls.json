@@ -1,0 +1,34 @@
+{
+  "component": "shot-chart",
+  "controls": [
+    {
+      "id": "kind",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Made",
+          "label": "Made",
+          "selected": false
+        },
+        {
+          "value": "Missed",
+          "label": "Missed",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo attempt"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export attempts"
+    }
+  ]
+}
