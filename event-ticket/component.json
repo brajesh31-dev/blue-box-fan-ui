@@ -1,0 +1,17 @@
+{
+  "slug": "event-ticket",
+  "title": "Event Ticket",
+  "category": "Design desk",
+  "description": "Customize a fictional school sports event admission ticket and download its print-ready SVG.",
+  "package": "@brajesh31-dev/bluebox-event-ticket",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "event-ticket.css",
+  "script": "event-ticket.js",
+  "art": "assets/event-ticket.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
