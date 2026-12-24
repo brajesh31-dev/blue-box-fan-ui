@@ -1,0 +1,27 @@
+{
+  "component": "serve-draw",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "coin",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "history",
+      "tag": "ol",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
