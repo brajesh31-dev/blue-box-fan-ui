@@ -1,0 +1,17 @@
+{
+  "slug": "practice-calendar",
+  "title": "Practice Calendar",
+  "category": "Club planning",
+  "description": "Book fictional club sessions in a weekly grid, detecting duplicate slot reservations and allowing removal.",
+  "package": "@brajesh31-dev/bluebox-practice-calendar",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "practice-calendar.css",
+  "script": "practice-calendar.js",
+  "art": "assets/practice-calendar.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
