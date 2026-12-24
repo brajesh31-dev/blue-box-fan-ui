@@ -1,0 +1,54 @@
+{
+  "component": "event-ticket",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "attributes": {
+        "value": "Gym Festival",
+        "maxlength": "16"
+      }
+    },
+    {
+      "id": "day",
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-23"
+      }
+    },
+    {
+      "id": "row",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "A01",
+          "label": "A01",
+          "selected": false
+        },
+        {
+          "value": "A02",
+          "label": "A02",
+          "selected": false
+        },
+        {
+          "value": "B01",
+          "label": "B01",
+          "selected": false
+        },
+        {
+          "value": "B02",
+          "label": "B02",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download ticket"
+    }
+  ]
+}
