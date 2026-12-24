@@ -1,0 +1,15 @@
+{
+  "component": "notice-board",
+  "controlDefaults": {
+    "entry": {
+      "maxlength": "80",
+      "value": "Friendly match Friday"
+    },
+    "post": {},
+    "query": {
+      "type": "search"
+    },
+    "undo": {}
+  },
+  "stateDescription": "Initial notice id1, post increments monotonically with trimmed nonempty text. Search case-insensitive substring; pinned first then id. Remove history restores same item and pin state."
+}
