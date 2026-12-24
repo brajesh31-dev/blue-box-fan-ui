@@ -1,0 +1,9 @@
+{
+  "component": "court-positions",
+  "controlDefaults": {
+    "player": {},
+    "swap": {},
+    "reset": {}
+  },
+  "stateDescription": "Taiki begins cell1 and Kyo cell9. Selected player may move to open cell or own cell; overlap rejected. Swap exchanges positions."
+}
