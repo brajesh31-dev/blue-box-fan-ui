@@ -1,0 +1,29 @@
+{
+  "component": "badminton-score",
+  "controls": [
+    {
+      "id": "pa",
+      "tag": "button",
+      "attributes": {},
+      "label": "Taiki point"
+    },
+    {
+      "id": "pb",
+      "tag": "button",
+      "attributes": {},
+      "label": "Visitor point"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo point"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "New game"
+    }
+  ]
+}
