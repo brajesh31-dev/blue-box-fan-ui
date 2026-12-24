@@ -1,0 +1,17 @@
+{
+  "slug": "basketball-scorebook",
+  "title": "Basketball Scorebook",
+  "category": "Match records",
+  "description": "Track one, two and three-point baskets by team and retain an inspectable event ledger.",
+  "package": "@brajesh31-dev/bluebox-basketball-scorebook",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "basketball-scorebook.css",
+  "script": "basketball-scorebook.js",
+  "art": "assets/basketball-scorebook.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
