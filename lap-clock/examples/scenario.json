@@ -1,0 +1,23 @@
+{
+  "component": "lap-clock",
+  "title": "Lap Clock",
+  "description": "Start, record one lap, pause: 1 LAPS and Lap disabled. Reset gives 0.0 s and zero laps; do not assert a fixed unpredictable interval.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#start"
+    },
+    {
+      "kind": "click",
+      "selector": "#lap"
+    },
+    {
+      "kind": "click",
+      "selector": "#pause"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 LAPS"
+  }
+}
