@@ -1,0 +1,31 @@
+{
+  "component": "line-call",
+  "controls": [
+    {
+      "id": "x",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "300",
+        "value": "150"
+      }
+    },
+    {
+      "id": "y",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "240",
+        "value": "120"
+      }
+    },
+    {
+      "id": "line",
+      "tag": "button",
+      "attributes": {},
+      "label": "Place on line"
+    }
+  ]
+}
