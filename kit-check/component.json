@@ -1,0 +1,17 @@
+{
+  "slug": "kit-check",
+  "title": "Kit Check",
+  "category": "Club planning",
+  "description": "Check a fictional club kit inventory before a match and export the checked list.",
+  "package": "@brajesh31-dev/bluebox-kit-check",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "kit-check.css",
+  "script": "kit-check.js",
+  "art": "assets/kit-check.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
