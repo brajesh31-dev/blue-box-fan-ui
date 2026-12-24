@@ -1,0 +1,17 @@
+{
+  "slug": "court-positions",
+  "title": "Court Positions",
+  "category": "Court geometry",
+  "description": "Choose a model player and move their marker among nine labeled court cells; prevent marker overlap.",
+  "package": "@brajesh31-dev/bluebox-court-positions",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "court-positions.css",
+  "script": "court-positions.js",
+  "art": "assets/court-positions.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
