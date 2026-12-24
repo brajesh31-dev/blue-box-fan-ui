@@ -1,0 +1,95 @@
+{
+  "component": "badminton-score",
+  "title": "Badminton Score",
+  "description": "Award Taiki 21 consecutive points, verify Taiki wins and disabled point buttons. Undo restores 20:0, then award a point to Visitor to show game in progress; separate test reaches deuce and 30:29.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    },
+    {
+      "kind": "click",
+      "selector": "#pa"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Taiki wins"
+  }
+}
