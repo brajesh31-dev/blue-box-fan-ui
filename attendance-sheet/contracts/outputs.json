@@ -1,0 +1,27 @@
+{
+  "component": "attendance-sheet",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "roster",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "tally",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
