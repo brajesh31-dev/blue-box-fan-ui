@@ -1,0 +1,17 @@
+{
+  "slug": "school-bell",
+  "title": "School Bell",
+  "category": "School life",
+  "description": "Move a simulated school clock and identify the class period or break from a fictional timetable.",
+  "package": "@brajesh31-dev/bluebox-school-bell",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-bell.css",
+  "script": "school-bell.js",
+  "art": "assets/school-bell.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
