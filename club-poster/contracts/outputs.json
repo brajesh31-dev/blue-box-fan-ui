@@ -1,0 +1,32 @@
+{
+  "component": "club-poster",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "poster",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "heading",
+      "tag": "h2",
+      "attributes": {}
+    },
+    {
+      "id": "body",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
