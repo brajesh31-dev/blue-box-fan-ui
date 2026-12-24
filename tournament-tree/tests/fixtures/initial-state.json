@@ -1,0 +1,7 @@
+{
+  "component": "tournament-tree",
+  "controlDefaults": {
+    "reset": {}
+  },
+  "stateDescription": "Two semifinal choices unlock final choices. A change to either semifinal invalidates the old final champion; selecting same winner keeps it."
+}
