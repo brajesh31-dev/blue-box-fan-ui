@@ -9,11 +9,20 @@
     "line-call.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/blue-box-fan-ui.git",
     "directory": "line-call"
-  }
+  },
+  "private": true
 }
