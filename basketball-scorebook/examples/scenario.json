@@ -1,0 +1,24 @@
+{
+  "component": "basketball-scorebook",
+  "title": "Basketball Scorebook",
+  "description": "Click +3 Basket for Home, select Away then +2 Basket, inspect Home 3 and Away 2. Undo leaves Home 3 while Away returns zero.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "+3 Basket"
+    },
+    {
+      "kind": "value",
+      "selector": "#team",
+      "value": "Away"
+    },
+    {
+      "kind": "named",
+      "selector": "+2 Basket"
+    }
+  ],
+  "expected": {
+    "selector": "#away",
+    "text": "2"
+  }
+}
