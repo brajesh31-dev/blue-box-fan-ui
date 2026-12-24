@@ -1,0 +1,18 @@
+{
+  "component": "jersey-studio",
+  "controlDefaults": {
+    "initial": {
+      "maxlength": "5",
+      "value": "BB"
+    },
+    "num": {
+      "type": "number",
+      "min": "0",
+      "max": "99",
+      "value": "7"
+    },
+    "color": {},
+    "save": {}
+  },
+  "stateDescription": "Color select controls SVG fill, initials are plain text and numeric number rounds/clamps0–99. Download serializes jersey SVG."
+}
