@@ -1,0 +1,10 @@
+{
+  "component": "lap-clock",
+  "controlDefaults": {
+    "start": {},
+    "pause": {},
+    "lap": {},
+    "reset": {}
+  },
+  "stateDescription": "Elapsed milliseconds use performance.now, accumulated on pause. Running start and pause states are separate; each lap stores cumulative time and rows report differences. Reset clears all."
+}
