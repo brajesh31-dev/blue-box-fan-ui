@@ -1,0 +1,5 @@
+{
+  "component": "badminton-score",
+  "selector": "#result",
+  "text": "Taiki wins"
+}
