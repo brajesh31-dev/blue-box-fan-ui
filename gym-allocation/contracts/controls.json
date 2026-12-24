@@ -1,0 +1,28 @@
+{
+  "component": "gym-allocation",
+  "controls": [
+    {
+      "id": "club",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Badminton",
+          "label": "Badminton",
+          "selected": false
+        },
+        {
+          "value": "Basketball",
+          "label": "Basketball",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear allocations"
+    }
+  ]
+}
