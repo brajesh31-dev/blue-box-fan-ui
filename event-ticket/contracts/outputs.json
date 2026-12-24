@@ -1,0 +1,37 @@
+{
+  "component": "event-ticket",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "ticket",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "event",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "date",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "seat",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
