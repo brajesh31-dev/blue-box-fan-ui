@@ -1,0 +1,29 @@
+{
+  "component": "kit-check",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "kit",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "bar",
+      "tag": "progress",
+      "attributes": {
+        "max": "5"
+      }
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
