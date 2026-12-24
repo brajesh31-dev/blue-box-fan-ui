@@ -1,0 +1,10 @@
+{
+  "component": "shuttle-stock",
+  "controlDefaults": {
+    "tube": {},
+    "use": {},
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "Initial25 units; adding tube adds12 and can reach120 max; remove subtracts1; snapshot history restores prior count. Display full tubes floor(n/12), loose n mod12."
+}
