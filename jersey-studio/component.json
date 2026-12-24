@@ -1,0 +1,17 @@
+{
+  "slug": "jersey-studio",
+  "title": "Jersey Studio",
+  "category": "Design desk",
+  "description": "Personalize a fictional team jersey preview by color and number, then export the actual design.",
+  "package": "@brajesh31-dev/bluebox-jersey-studio",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "jersey-studio.css",
+  "script": "jersey-studio.js",
+  "art": "assets/jersey-studio.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
