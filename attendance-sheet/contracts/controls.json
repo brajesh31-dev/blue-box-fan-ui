@@ -1,0 +1,17 @@
+{
+  "component": "attendance-sheet",
+  "controls": [
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear marks"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download CSV"
+    }
+  ]
+}
