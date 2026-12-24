@@ -1,0 +1,17 @@
+{
+  "slug": "gym-allocation",
+  "title": "Gym Allocation",
+  "category": "Club planning",
+  "description": "Allocate two model clubs across six court blocks with a limited block allowance and release blocks by clicking.",
+  "package": "@brajesh31-dev/bluebox-gym-allocation",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "gym-allocation.css",
+  "script": "gym-allocation.js",
+  "art": "assets/gym-allocation.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
