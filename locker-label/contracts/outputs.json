@@ -1,0 +1,42 @@
+{
+  "component": "locker-label",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "label",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "bg",
+      "tag": "rect",
+      "attributes": {}
+    },
+    {
+      "id": "initial",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "number",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "sport",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
