@@ -1,0 +1,32 @@
+{
+  "component": "badminton-score",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "a",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "b",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "result",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
