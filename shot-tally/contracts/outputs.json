@@ -1,0 +1,32 @@
+{
+  "component": "shot-tally",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "pct",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "fill",
+      "tag": "i",
+      "attributes": {}
+    },
+    {
+      "id": "ratio",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
