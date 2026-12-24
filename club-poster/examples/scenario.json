@@ -1,0 +1,21 @@
+{
+  "component": "club-poster",
+  "title": "Club Poster",
+  "description": "Set title Welcome team and alignment center; heading text Welcome team, CSS center, JSON title same. Change message independently.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Welcome team"
+    },
+    {
+      "kind": "value",
+      "selector": "#align",
+      "value": "center"
+    }
+  ],
+  "expected": {
+    "selector": "#heading",
+    "text": "Welcome team"
+  }
+}
