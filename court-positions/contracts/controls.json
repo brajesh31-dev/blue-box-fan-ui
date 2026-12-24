@@ -1,0 +1,34 @@
+{
+  "component": "court-positions",
+  "controls": [
+    {
+      "id": "player",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Taiki",
+          "label": "Taiki",
+          "selected": false
+        },
+        {
+          "value": "Kyo",
+          "label": "Kyo",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Swap positions"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset layout"
+    }
+  ]
+}
