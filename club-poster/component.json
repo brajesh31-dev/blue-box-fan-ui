@@ -1,0 +1,17 @@
+{
+  "slug": "club-poster",
+  "title": "Club Poster",
+  "category": "Design desk",
+  "description": "Compose a fictional club announcement using headline, alignment and accent color controls, and export its exact text settings.",
+  "package": "@brajesh31-dev/bluebox-club-poster",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "club-poster.css",
+  "script": "club-poster.js",
+  "art": "assets/club-poster.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
