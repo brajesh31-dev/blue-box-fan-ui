@@ -1,0 +1,17 @@
+{
+  "slug": "locker-label",
+  "title": "Locker Label",
+  "category": "Design desk",
+  "description": "Personalize and export a printable vector locker label with club, initials and number.",
+  "package": "@brajesh31-dev/bluebox-locker-label",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "locker-label.css",
+  "script": "locker-label.js",
+  "art": "assets/locker-label.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
