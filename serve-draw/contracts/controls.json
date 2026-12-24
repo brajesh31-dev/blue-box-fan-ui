@@ -1,0 +1,23 @@
+{
+  "component": "serve-draw",
+  "controls": [
+    {
+      "id": "draw",
+      "tag": "button",
+      "attributes": {},
+      "label": "Draw a side"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo draw"
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear record"
+    }
+  ]
+}
