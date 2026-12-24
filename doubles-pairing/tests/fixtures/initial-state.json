@@ -1,0 +1,10 @@
+{
+  "component": "doubles-pairing",
+  "controlDefaults": {
+    "one": {},
+    "two": {},
+    "pair": {},
+    "reset": {}
+  },
+  "stateDescription": "Six fixed names are filtered against all saved pairs; both selects contain available names. Same player is rejected. Release removes a pair and redraws options."
+}
