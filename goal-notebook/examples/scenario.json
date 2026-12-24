@@ -1,0 +1,20 @@
+{
+  "component": "goal-notebook",
+  "title": "Goal Notebook",
+  "description": "Set target4 then plus for100% COMPLETE; plus disables. Minus gives75%; reset gives zero. Lower target check clipping.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#target",
+      "value": "4"
+    },
+    {
+      "kind": "click",
+      "selector": "#plus"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "100% COMPLETE"
+  }
+}
