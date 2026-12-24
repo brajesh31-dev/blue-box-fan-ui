@@ -1,0 +1,31 @@
+{
+  "component": "shot-tally",
+  "controls": [
+    {
+      "id": "attempts",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "1000",
+        "value": "20"
+      }
+    },
+    {
+      "id": "made",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "1000",
+        "value": "12"
+      }
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset sample"
+    }
+  ]
+}
