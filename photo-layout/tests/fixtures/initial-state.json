@@ -1,0 +1,12 @@
+{
+  "component": "photo-layout",
+  "controlDefaults": {
+    "text": {
+      "maxlength": "25",
+      "value": "After school club"
+    },
+    "color": {},
+    "save": {}
+  },
+  "stateDescription": "Plain caption text and predefined color update the SVG frame. The vector contains geometric design without external photo artwork."
+}
