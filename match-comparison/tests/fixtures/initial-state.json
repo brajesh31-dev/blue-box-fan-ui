@@ -1,0 +1,13 @@
+{
+  "component": "match-comparison",
+  "controlDefaults": {
+    "home": {
+      "value": "12,18,17"
+    },
+    "away": {
+      "value": "15,13,14"
+    },
+    "swap": {}
+  },
+  "stateDescription": "Each comma-separated list contains up to12 unsigned integers0–100. Totals and point margin derive from valid lists; invalid input clears graph and shows prompt."
+}
