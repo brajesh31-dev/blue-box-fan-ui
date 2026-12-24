@@ -1,0 +1,17 @@
+{
+  "slug": "rally-sequence",
+  "title": "Rally Sequence",
+  "category": "Match records",
+  "description": "Record an imagined sequence of rally shots, alternate player labels automatically, and undo or export the sequence.",
+  "package": "@brajesh31-dev/bluebox-rally-sequence",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "rally-sequence.css",
+  "script": "rally-sequence.js",
+  "art": "assets/rally-sequence.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
