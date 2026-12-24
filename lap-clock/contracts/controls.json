@@ -1,0 +1,29 @@
+{
+  "component": "lap-clock",
+  "controls": [
+    {
+      "id": "start",
+      "tag": "button",
+      "attributes": {},
+      "label": "Start"
+    },
+    {
+      "id": "pause",
+      "tag": "button",
+      "attributes": {},
+      "label": "Pause"
+    },
+    {
+      "id": "lap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Lap"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset"
+    }
+  ]
+}
