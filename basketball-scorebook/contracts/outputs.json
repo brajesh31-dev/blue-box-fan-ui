@@ -1,0 +1,32 @@
+{
+  "component": "basketball-scorebook",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "home",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "away",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "events",
+      "tag": "ol",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
