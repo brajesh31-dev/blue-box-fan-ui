@@ -1,0 +1,19 @@
+{
+  "component": "line-call",
+  "controlDefaults": {
+    "x": {
+      "type": "range",
+      "min": "0",
+      "max": "300",
+      "value": "150"
+    },
+    "y": {
+      "type": "range",
+      "min": "0",
+      "max": "240",
+      "value": "120"
+    },
+    "line": {}
+  },
+  "stateDescription": "Range values set a dot coordinate; the sample rectangle includes x45–255 and y30–210 inclusive. The on-line button sets 45,120, which is IN."
+}
