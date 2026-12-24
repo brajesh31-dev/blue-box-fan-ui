@@ -1,0 +1,25 @@
+{
+  "component": "match-comparison",
+  "controls": [
+    {
+      "id": "home",
+      "tag": "input",
+      "attributes": {
+        "value": "12,18,17"
+      }
+    },
+    {
+      "id": "away",
+      "tag": "input",
+      "attributes": {
+        "value": "15,13,14"
+      }
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "attributes": {},
+      "label": "Swap teams"
+    }
+  ]
+}
