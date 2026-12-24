@@ -1,0 +1,17 @@
+{
+  "slug": "match-comparison",
+  "title": "Match Comparison",
+  "category": "Match records",
+  "description": "Compare two fictional team score sequences side by side, with cumulative points and actual point differential.",
+  "package": "@brajesh31-dev/bluebox-match-comparison",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "match-comparison.css",
+  "script": "match-comparison.js",
+  "art": "assets/match-comparison.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
