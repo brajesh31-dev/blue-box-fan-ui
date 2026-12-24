@@ -1,0 +1,37 @@
+{
+  "component": "jersey-studio",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "jersey",
+      "tag": "svg",
+      "attributes": {}
+    },
+    {
+      "id": "shirt",
+      "tag": "path",
+      "attributes": {}
+    },
+    {
+      "id": "initials",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "number",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
