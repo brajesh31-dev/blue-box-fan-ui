@@ -1,0 +1,27 @@
+{
+  "component": "doubles-pairing",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "pairs",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "available",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
