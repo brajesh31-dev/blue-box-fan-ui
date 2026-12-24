@@ -1,0 +1,34 @@
+{
+  "component": "goal-notebook",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "pages",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "reading",
+      "tag": "strong",
+      "attributes": {}
+    },
+    {
+      "id": "progress",
+      "tag": "progress",
+      "attributes": {
+        "max": "1"
+      }
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
