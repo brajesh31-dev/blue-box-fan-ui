@@ -1,0 +1,18 @@
+{
+  "component": "locker-label",
+  "controlDefaults": {
+    "name": {
+      "value": "TI",
+      "maxlength": "5"
+    },
+    "num": {
+      "type": "number",
+      "min": "1",
+      "max": "999",
+      "value": "17"
+    },
+    "club": {},
+    "save": {}
+  },
+  "stateDescription": "Plain initials are uppercased, number rounded and clamped 1–999 then padded to three digits. Club changes fixed fill color. Export serializes local SVG."
+}
