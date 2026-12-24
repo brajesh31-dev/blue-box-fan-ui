@@ -1,0 +1,17 @@
+{
+  "slug": "shot-chart",
+  "title": "Shot Chart",
+  "category": "Match records",
+  "description": "Plot fictional made and missed basketball attempts into court zones; calculate zone totals and export the attempt data.",
+  "package": "@brajesh31-dev/bluebox-shot-chart",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shot-chart.css",
+  "script": "shot-chart.js",
+  "art": "assets/shot-chart.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
