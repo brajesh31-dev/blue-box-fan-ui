@@ -1,0 +1,17 @@
+{
+  "slug": "shot-tally",
+  "title": "Shot Tally",
+  "category": "Match records",
+  "description": "Enter sample attempts and successful shots to show exact percentage with a live bar and sensible validation.",
+  "package": "@brajesh31-dev/bluebox-shot-tally",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shot-tally.css",
+  "script": "shot-tally.js",
+  "art": "assets/shot-tally.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
