@@ -1,0 +1,29 @@
+{
+  "component": "doubles-pairing",
+  "controls": [
+    {
+      "id": "one",
+      "tag": "select",
+      "attributes": {},
+      "options": []
+    },
+    {
+      "id": "two",
+      "tag": "select",
+      "attributes": {},
+      "options": []
+    },
+    {
+      "id": "pair",
+      "tag": "button",
+      "attributes": {},
+      "label": "Create pair"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset pairs"
+    }
+  ]
+}
