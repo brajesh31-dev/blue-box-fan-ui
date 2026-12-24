@@ -1,0 +1,9 @@
+{
+  "component": "rally-sequence",
+  "controlDefaults": {
+    "undo": {},
+    "reset": {},
+    "save": {}
+  },
+  "stateDescription": "An array stores four allowed shot labels; player name alternates by index Taiki/Visitor. Undo removes last entry, leaving alternating sequence consistent."
+}
