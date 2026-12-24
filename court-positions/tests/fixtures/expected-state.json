@@ -1,0 +1,5 @@
+{
+  "component": "court-positions",
+  "selector": "#court button:nth-child(5)",
+  "text": "Taiki"
+}
