@@ -1,0 +1,46 @@
+{
+  "component": "locker-label",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "value": "TI",
+        "maxlength": "5"
+      }
+    },
+    {
+      "id": "num",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "999",
+        "value": "17"
+      }
+    },
+    {
+      "id": "club",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Badminton",
+          "label": "Badminton",
+          "selected": false
+        },
+        {
+          "value": "Basketball",
+          "label": "Basketball",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download SVG"
+    }
+  ]
+}
