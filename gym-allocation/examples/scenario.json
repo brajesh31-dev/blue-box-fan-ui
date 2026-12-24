@@ -1,0 +1,31 @@
+{
+  "component": "gym-allocation",
+  "title": "Gym Allocation",
+  "description": "Allocate first three blocks to default Badminton, attempt Block4 (limit message), then release Block1 to yield 2/6 USED.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Block 1 Open"
+    },
+    {
+      "kind": "named",
+      "selector": "Block 2 Open"
+    },
+    {
+      "kind": "named",
+      "selector": "Block 3 Open"
+    },
+    {
+      "kind": "named",
+      "selector": "Block 4 Open"
+    },
+    {
+      "kind": "named",
+      "selector": "Block 1 Badminton"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/6 USED"
+  }
+}
