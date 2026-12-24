@@ -1,0 +1,20 @@
+{
+  "component": "line-call",
+  "title": "Line Call",
+  "description": "Move x to 20 to show OUT, then Place on line to show IN. The marker x coordinate is 45 and y120.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#x",
+      "value": "20"
+    },
+    {
+      "kind": "click",
+      "selector": "#line"
+    }
+  ],
+  "expected": {
+    "selector": "#call",
+    "text": "IN"
+  }
+}
