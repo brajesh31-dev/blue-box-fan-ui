@@ -1,0 +1,19 @@
+{
+  "component": "shot-tally",
+  "controlDefaults": {
+    "attempts": {
+      "type": "number",
+      "min": "0",
+      "max": "1000",
+      "value": "20"
+    },
+    "made": {
+      "type": "number",
+      "min": "0",
+      "max": "1000",
+      "value": "12"
+    },
+    "reset": {}
+  },
+  "stateDescription": "Integer attempts 0–1000 and made 0–attempts. Invalid values produce Invalid and zero-width fill; zero attempts shows em dash instead of dividing by zero."
+}
