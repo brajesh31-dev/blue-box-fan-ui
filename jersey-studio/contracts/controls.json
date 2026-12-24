@@ -1,0 +1,51 @@
+{
+  "component": "jersey-studio",
+  "controls": [
+    {
+      "id": "initial",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "5",
+        "value": "BB"
+      }
+    },
+    {
+      "id": "num",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "99",
+        "value": "7"
+      }
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#246d9f",
+          "label": "Sky blue",
+          "selected": false
+        },
+        {
+          "value": "#153451",
+          "label": "Navy",
+          "selected": false
+        },
+        {
+          "value": "#73476d",
+          "label": "Plum",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export jersey SVG"
+    }
+  ]
+}
