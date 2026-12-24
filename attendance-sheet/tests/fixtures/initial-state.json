@@ -1,0 +1,8 @@
+{
+  "component": "attendance-sheet",
+  "controlDefaults": {
+    "reset": {},
+    "save": {}
+  },
+  "stateDescription": "Five predefined names cycle Unmarked→Present→Absent→Unmarked independently. Counts derive from state; CSV lists all names and states."
+}
