@@ -1,0 +1,15 @@
+{
+  "component": "court-positions",
+  "title": "Court Positions",
+  "description": "Select default Taiki, activate Cell 5 Open, inspect fifth button text Taiki. Swap and fifth becomes Kyo; Reset restores endpoints.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Cell 5 Open"
+    }
+  ],
+  "expected": {
+    "selector": "#court button:nth-child(5)",
+    "text": "Taiki"
+  }
+}
