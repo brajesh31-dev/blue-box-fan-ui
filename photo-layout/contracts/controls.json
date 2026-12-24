@@ -1,0 +1,41 @@
+{
+  "component": "photo-layout",
+  "controls": [
+    {
+      "id": "text",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "25",
+        "value": "After school club"
+      }
+    },
+    {
+      "id": "color",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#225f94",
+          "label": "Blue",
+          "selected": false
+        },
+        {
+          "value": "#76557b",
+          "label": "Lilac",
+          "selected": false
+        },
+        {
+          "value": "#2c5546",
+          "label": "Green",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Download layout"
+    }
+  ]
+}
