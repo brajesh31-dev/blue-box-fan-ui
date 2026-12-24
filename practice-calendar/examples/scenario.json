@@ -1,0 +1,15 @@
+{
+  "component": "practice-calendar",
+  "title": "Practice Calendar",
+  "description": "Select default Mon Morning Badminton and Book; 1/10 BOOKED. Book again to see duplicate message, then click occupied slot to return zero.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#book"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/10 BOOKED"
+  }
+}
