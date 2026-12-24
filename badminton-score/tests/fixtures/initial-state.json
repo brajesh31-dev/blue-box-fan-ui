@@ -1,0 +1,10 @@
+{
+  "component": "badminton-score",
+  "controlDefaults": {
+    "pa": {},
+    "pb": {},
+    "undo": {},
+    "reset": {}
+  },
+  "stateDescription": "Two integer scores begin zero. A player wins at 21 with a two-point lead, or at 30 with any lead; both score buttons disable after a winner. History stores previous score pairs, not only event count."
+}
