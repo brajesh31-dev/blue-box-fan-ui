@@ -1,0 +1,15 @@
+{
+  "component": "serve-draw",
+  "title": "Serve Draw",
+  "description": "Draw once to observe one entry, undo returns zero and question mark. A fixture checks count, not a chosen random side.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#draw"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 DRAWS"
+  }
+}
