@@ -1,0 +1,19 @@
+{
+  "component": "attendance-sheet",
+  "title": "Attendance Sheet",
+  "description": "Activate Taiki · Unmarked then Taiki · Present; tally 0 present · 1 absent. Clear marks restores all unmarked.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Taiki · Unmarked"
+    },
+    {
+      "kind": "named",
+      "selector": "Taiki · Present"
+    }
+  ],
+  "expected": {
+    "selector": "#tally",
+    "text": "0 present · 1 absent"
+  }
+}
