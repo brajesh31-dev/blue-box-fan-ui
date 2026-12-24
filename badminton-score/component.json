@@ -1,0 +1,17 @@
+{
+  "slug": "badminton-score",
+  "title": "Badminton Score",
+  "category": "Match records",
+  "description": "Record a fictional simplified 21-point badminton game with deuce, 30-point cap and reversible scorekeeping.",
+  "package": "@brajesh31-dev/bluebox-badminton-score",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "badminton-score.css",
+  "script": "badminton-score.js",
+  "art": "assets/badminton-score.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
