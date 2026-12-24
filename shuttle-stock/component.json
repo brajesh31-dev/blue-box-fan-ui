@@ -1,0 +1,17 @@
+{
+  "slug": "shuttle-stock",
+  "title": "Shuttle Stock",
+  "category": "Club planning",
+  "description": "Manage sample shuttle stock as full tubes and loose units, with exact totals and stock limits.",
+  "package": "@brajesh31-dev/bluebox-shuttle-stock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shuttle-stock.css",
+  "script": "shuttle-stock.js",
+  "art": "assets/shuttle-stock.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
