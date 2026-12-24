@@ -1,0 +1,17 @@
+{
+  "slug": "serve-draw",
+  "title": "Serve Draw",
+  "category": "Match logistics",
+  "description": "Arrange a fair coin draw for fictional starting sides, keeping a reversible draw log.",
+  "package": "@brajesh31-dev/bluebox-serve-draw",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "serve-draw.css",
+  "script": "serve-draw.js",
+  "art": "assets/serve-draw.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
