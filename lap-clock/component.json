@@ -1,0 +1,17 @@
+{
+  "slug": "lap-clock",
+  "title": "Lap Clock",
+  "category": "Club planning",
+  "description": "Run a reversible local elapsed-time stopwatch and record lap splits for fictional club event timing.",
+  "package": "@brajesh31-dev/bluebox-lap-clock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lap-clock.css",
+  "script": "lap-clock.js",
+  "art": "assets/lap-clock.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
