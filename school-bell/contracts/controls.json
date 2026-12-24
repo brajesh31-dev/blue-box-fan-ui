@@ -1,0 +1,19 @@
+{
+  "component": "school-bell",
+  "controls": [
+    {
+      "id": "time",
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "09:15"
+      }
+    },
+    {
+      "id": "next",
+      "tag": "button",
+      "attributes": {},
+      "label": "Next bell"
+    }
+  ]
+}
