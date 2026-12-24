@@ -1,0 +1,27 @@
+{
+  "component": "shot-chart",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "zones",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "rate",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
