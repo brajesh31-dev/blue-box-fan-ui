@@ -1,0 +1,17 @@
+{
+  "slug": "photo-layout",
+  "title": "Photo Layout",
+  "category": "Design desk",
+  "description": "Create a fictional club photo-card layout with a live border, caption and actual SVG export referencing no external artwork.",
+  "package": "@brajesh31-dev/bluebox-photo-layout",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-layout.css",
+  "script": "photo-layout.js",
+  "art": "assets/photo-layout.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
