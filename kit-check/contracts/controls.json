@@ -1,0 +1,23 @@
+{
+  "component": "kit-check",
+  "controls": [
+    {
+      "id": "all",
+      "tag": "button",
+      "attributes": {},
+      "label": "Check all"
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Uncheck all"
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export checklist"
+    }
+  ]
+}
