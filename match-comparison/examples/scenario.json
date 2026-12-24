@@ -1,0 +1,15 @@
+{
+  "component": "match-comparison",
+  "title": "Match Comparison",
+  "description": "Default Home +5; Swap teams gives Away +5. Set Home oops to inspect Enter 1–12 scores, 0–100.; valid restore recalculates.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#swap"
+    }
+  ],
+  "expected": {
+    "selector": "#margin",
+    "text": "Away +5"
+  }
+}
