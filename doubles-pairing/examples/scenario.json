@@ -1,0 +1,15 @@
+{
+  "component": "doubles-pairing",
+  "title": "Doubles Pairing",
+  "description": "Use default two names to create 1 PAIRS; available options drop from six to four. Release 1 restores six. Select same player and inspect rejection.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#pair"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 PAIRS"
+  }
+}
