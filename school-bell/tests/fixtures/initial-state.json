@@ -1,0 +1,11 @@
+{
+  "component": "school-bell",
+  "controlDefaults": {
+    "time": {
+      "type": "time",
+      "value": "09:15"
+    },
+    "next": {}
+  },
+  "stateDescription": "Sample intervals are half-open: time includes start, excludes end. Next moves to end of first period whose end exceeds current time. Outside all periods shows OFF TIMETABLE."
+}
