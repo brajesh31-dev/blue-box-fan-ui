@@ -1,0 +1,9 @@
+{
+  "component": "basketball-scorebook",
+  "controlDefaults": {
+    "team": {},
+    "undo": {},
+    "clear": {}
+  },
+  "stateDescription": "An event array stores selected Home/Away and integer point values 1,2,3. Totals derive from event history; undo removes last event from either team."
+}
