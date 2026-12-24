@@ -1,0 +1,21 @@
+{
+  "component": "event-ticket",
+  "title": "Event Ticket",
+  "description": "Enter Blue Match and choose B02; SVG seat text B02; title changes independently and download includes Blue Match.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Blue Match"
+    },
+    {
+      "kind": "value",
+      "selector": "#row",
+      "value": "B02"
+    }
+  ],
+  "expected": {
+    "selector": "#seat",
+    "text": "B02"
+  }
+}
