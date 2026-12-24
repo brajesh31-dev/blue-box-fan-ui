@@ -1,0 +1,17 @@
+{
+  "slug": "notice-board",
+  "title": "Notice Board",
+  "category": "School life",
+  "description": "Post and search fictional student club notices, pin important items, and remove them with undo.",
+  "package": "@brajesh31-dev/bluebox-notice-board",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "notice-board.css",
+  "script": "notice-board.js",
+  "art": "assets/notice-board.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
