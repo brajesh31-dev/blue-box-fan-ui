@@ -1,0 +1,32 @@
+{
+  "component": "notice-board",
+  "controls": [
+    {
+      "id": "entry",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "80",
+        "value": "Friendly match Friday"
+      }
+    },
+    {
+      "id": "post",
+      "tag": "button",
+      "attributes": {},
+      "label": "Post notice"
+    },
+    {
+      "id": "query",
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo removal"
+    }
+  ]
+}
