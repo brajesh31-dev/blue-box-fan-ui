@@ -1,0 +1,9 @@
+{
+  "component": "serve-draw",
+  "controlDefaults": {
+    "draw": {},
+    "undo": {},
+    "clear": {}
+  },
+  "stateDescription": "A local byte from crypto.getRandomValues modulo two selects Home or Away; history stores drawn side. The outcome is intentionally nondeterministic; initial coin displays question mark."
+}
