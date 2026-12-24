@@ -1,0 +1,23 @@
+{
+  "component": "tournament-tree",
+  "title": "Tournament Tree",
+  "description": "Choose Taiki and Kyo, then Final Taiki to show CHAMPION Taiki. Change first semifinal to Riku to reopen bracket.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Taiki"
+    },
+    {
+      "kind": "named",
+      "selector": "Kyo"
+    },
+    {
+      "kind": "named",
+      "selector": "Final Taiki"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "CHAMPION Taiki"
+  }
+}
