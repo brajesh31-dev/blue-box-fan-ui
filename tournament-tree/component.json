@@ -1,0 +1,17 @@
+{
+  "slug": "tournament-tree",
+  "title": "Tournament Tree",
+  "category": "Match logistics",
+  "description": "Choose semifinal winners and then the fictional final champion; resetting a semifinal invalidates its downstream result.",
+  "package": "@brajesh31-dev/bluebox-tournament-tree",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "tournament-tree.css",
+  "script": "tournament-tree.js",
+  "art": "assets/tournament-tree.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
