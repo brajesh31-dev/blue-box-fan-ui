@@ -1,0 +1,24 @@
+{
+  "component": "notice-board",
+  "title": "Notice Board",
+  "description": "Post default Friendly match Friday, pin id2, query Friday and inspect 1 NOTICES. Remove id2 then Undo restores, clear query shows two.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#post"
+    },
+    {
+      "kind": "named",
+      "selector": "Pin 2"
+    },
+    {
+      "kind": "value",
+      "selector": "#query",
+      "value": "Friday"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 NOTICES"
+  }
+}
