@@ -1,0 +1,49 @@
+{
+  "component": "rally-sequence",
+  "controls": [
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {},
+      "label": "Undo shot"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "New rally"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {},
+      "label": "Export sequence"
+    }
+  ],
+  "namedControls": [
+    {
+      "tag": "button",
+      "attribute": "data-shot",
+      "value": "Clear",
+      "label": "Clear"
+    },
+    {
+      "tag": "button",
+      "attribute": "data-shot",
+      "value": "Drop",
+      "label": "Drop"
+    },
+    {
+      "tag": "button",
+      "attribute": "data-shot",
+      "value": "Drive",
+      "label": "Drive"
+    },
+    {
+      "tag": "button",
+      "attribute": "data-shot",
+      "value": "Net",
+      "label": "Net"
+    }
+  ]
+}
