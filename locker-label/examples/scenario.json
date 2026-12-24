@@ -1,0 +1,21 @@
+{
+  "component": "locker-label",
+  "title": "Locker Label",
+  "description": "Type CH, number 8; number reads 008, and exported SVG contains CH. Switch club independently to see color and label change.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#name",
+      "value": "CH"
+    },
+    {
+      "kind": "value",
+      "selector": "#num",
+      "value": "8"
+    }
+  ],
+  "expected": {
+    "selector": "#number",
+    "text": "008"
+  }
+}
