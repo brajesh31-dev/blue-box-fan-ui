@@ -1,0 +1,24 @@
+{
+  "component": "shot-chart",
+  "title": "Shot Chart",
+  "description": "Click Paint at Made, change to Missed then click Paint again; output becomes 1/2 made · 50.0%. Undo gives 1/1 made · 100.0%.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Paint"
+    },
+    {
+      "kind": "value",
+      "selector": "#kind",
+      "value": "Missed"
+    },
+    {
+      "kind": "named",
+      "selector": "Paint"
+    }
+  ],
+  "expected": {
+    "selector": "#rate",
+    "text": "1/2 made · 50.0%"
+  }
+}
