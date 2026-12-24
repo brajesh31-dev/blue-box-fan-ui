@@ -1,0 +1,16 @@
+{
+  "component": "shot-tally",
+  "title": "Shot Tally",
+  "description": "Default20 attempts12 made gives60.0%; set made25 to see Invalid. Reset restores 60.0%; set zero made/attempts to see em dash.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#made",
+      "value": "25"
+    }
+  ],
+  "expected": {
+    "selector": "#pct",
+    "text": "Invalid"
+  }
+}
