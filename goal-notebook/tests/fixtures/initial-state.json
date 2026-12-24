@@ -1,0 +1,15 @@
+{
+  "component": "goal-notebook",
+  "controlDefaults": {
+    "target": {
+      "type": "number",
+      "min": "1",
+      "max": "50",
+      "value": "12"
+    },
+    "plus": {},
+    "minus": {},
+    "reset": {}
+  },
+  "stateDescription": "Done begins3, target rounds/clamps1–50 and done clips if target decreases. Native plus/minus disable at target/zero; percentage rounds nearest integer."
+}
