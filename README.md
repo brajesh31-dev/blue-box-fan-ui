@@ -19,6 +19,7 @@ The underlying anime property and character names remain with their rights holde
 - [Architecture and verification](#architecture-and-verification)
 - [Accessibility and design](#accessibility-and-design)
 - [Security and release boundaries](#security-and-release-boundaries)
+- [Search discovery, social previews and deployment metadata](#search-discovery-social-previews-and-deployment-metadata)
 - [Developer documentation](#developer-documentation)
 
 ## Explore the after-school club
@@ -403,6 +404,21 @@ All production components are dependency-free and local. They do not send data e
 The development-only browser runtime is locked and audited. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
 GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+
+## Search discovery, social previews and deployment metadata
+
+The illustrated [live gallery](https://brajesh31-dev.github.io/blue-box-fan-ui/) declares one canonical Pages URL, a plain-language description, and Open Graph/Twitter sharing fields. The preview image is the same original unofficial cover already loaded by the gallery. These fields describe the public gallery, not the neutral code-only package or the underlying anime property; they do not imply that search engines have indexed the page or ranked it.
+
+The Pages build creates [sitemap.xml](https://brajesh31-dev.github.io/blue-box-fan-ui/sitemap.xml) using the machine-readable [component catalog](catalog.json) as its single source of truth. Its entries contain the root plus one URL per independently usable control. The build rejects invalid or duplicate slugs rather than silently emitting inconsistent URLs. When the collection expands, update the catalog as part of the same substantive component work rather than editing a second sitemap list. Existing artifact checks still exercise the actual interactive examples and preserve the gallery layout.
+
+### Release validation
+
+1. Check that the live gallery exposes the canonical URL and the description reflects the actual component count.
+2. Check the original cover loads and the Open Graph image points to that asset on the illustrated site.
+3. Check that the sitemap has the root and exactly one entry per catalog component, and open representative component URLs.
+4. Confirm browser, documentation, package, and security jobs passed before declaring the deployment updated.
+
+The code-only staging process removes the illustrated site's canonical and social-sharing fields from the packaged root document, substitutes a neutral description, and retains the actual component interactions and geometry-only decoration. Local packages need no search-index account, third-party tracker or external service. The repository About fields and topics use factual names and the live Pages URL; no search-engine submission or ranking claims are made. See [release instructions](docs/RELEASE.md) and [privacy notes](docs/PRIVACY.md).
 
 ## Developer documentation
 
