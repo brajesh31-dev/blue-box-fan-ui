@@ -23,6 +23,12 @@ function copy(relative){
  fs.mkdirSync(path.dirname(target),{recursive:true});
  if(/\.(html|css|js|cjs|json|md|ts)$/i.test(relative)){
    let content=fs.readFileSync(from,'utf8');
+   // Social previews and canonical addresses belong to the live illustrated gallery only.
+   if(relative==='index.html'){
+     content=content.replace(/<meta\s+(?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>/gi,'')
+       .replace(/<link\s+rel="canonical"[^>]*>/gi,'')
+       .replace(/<meta\s+name="description"[^>]*>/i,'<meta name="description" content="Explore 25 standalone original software UI components in the neutral code-only edition of Blue Box Fan UI.">');
+   }
    content=content.replace(/\.webp\b/g,'.svg').replaceAll("img.alt='Original fan-inspired '+ch[1]+' illustration'","img.alt='Neutral geometric '+ch[1]+' code-only decoration'").replace(/Unofficial original fan-inspired school gym scene of three teammates/ig,'Neutral geometric school sports code-only decoration').replace(/Original unofficial ([^\n<>"]+?) (?:illustration|club scene)/g,'Neutral geometric $1 code-only decoration').replace(/Original fan-inspired illustration · Unofficial school sports scene/g,'Neutral geometric decoration · Code-only edition').replace(/Original fan-inspired ([^"']+) illustration/g,'Neutral decorative $1 placeholder').replace(/original fan-inspired illustration/ig,'neutral code-only illustration').replace(/original fan-inspired school sports scene/ig,'neutral geometric code-only decoration');
    if(path.basename(relative)==='package.json'){
       const p=JSON.parse(content);assert.ok(p.name.startsWith('@brajesh31-dev/'));delete p.private;
