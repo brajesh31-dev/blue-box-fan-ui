@@ -51,13 +51,13 @@ npm pack . --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-blue-box-fan-ui-0.1.0.tgz --ignore-scripts
 ```
 
-For original-software distribution, a separately staged candidate substitutes neutral SVG decoration for fan WebP, retains underlying IP exclusions, and validates exact archives offline. Once an authorized maintainer actually publishes the corresponding code-only version to GitHub Packages and you authenticate for that registry:
+For original-software distribution, the published v0.1.0 code-only edition substitutes neutral SVG decoration for fan WebP, retains underlying IP exclusions, and validates exact archives offline. Install the [public umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/blue-box-fan-ui) using your authorized GitHub Packages registry session:
 
 ```sh
 npm install @brajesh31-dev/blue-box-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is a conditional command, not a claim of publication. Each component below has an independent package name and exact local install directions in its guide. No public npm registry publication is instructed.
+All 25 component packages and the umbrella package were published at v0.1.0. Each package's archive integrity was checked against the registry in the [verified publishing run](https://github.com/brajesh31-dev/blue-box-fan-ui/actions/runs/51743662480). Each component below has its own install command. Alternatively, download the code-only `.tgz` and verify `SHA256SUMS` from the [GitHub release](https://github.com/brajesh31-dev/blue-box-fan-ui/releases/tag/v0.1.0). The automatically generated GitHub source archives are not code-only distributions. No public npm registry publication is instructed.
 
 ## Component catalog
 
@@ -403,7 +403,7 @@ All production components are dependency-free and local. They do not send data e
 
 The development-only browser runtime is locked and audited. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. The scheduled read-only audit complements, not replaces, real security remediation.
 
-GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
+GitHub Pages deployment is gated by source, offline archive, neutral staged and built artifact verification. Release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication. The v0.1.0 release and all 26 public registry package versions have been independently verified; future releases still require actual QA and registry verification. Visibility and billing are separate account-level facts. Package distribution must not include fan raster art. Official anime IP remains excluded.
 
 ## Search discovery, social previews and deployment metadata
 
