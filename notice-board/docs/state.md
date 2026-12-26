@@ -12,6 +12,10 @@ Post default Friendly match Friday, pin id2, query Friday and inspect 1 NOTICES.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Search filters text only, using lowercased literal substring without trim. Pin changes sorting, not identity: pinned rows then ascending IDs. Posting trims and rejects an empty entry silently; it does not clear the input. Removed records enter a last-in-first-out undo stack, retaining original ID and pin state, and may still be hidden by the current query after restore. Summary counts visible filtered notices rather than total stored, and redraw rebuilds row controls without explicit focus restoration. No public posting or synchronization occurs.
+
 ### Input targets
 
 - `#entry` — input ; declared attributes {"maxlength": "80", "value": "Friendly match Friday"}
