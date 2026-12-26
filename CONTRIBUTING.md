@@ -12,4 +12,4 @@ See [architecture](docs/ARCHITECTURE.md), [testing](docs/TESTING.md) and [releas
 
 ## Edition and fictional state boundaries
 
-Preserve 25 source components and historical v0.1.0. Proposed v0.1.1 candidate excludes six named-character runtimes and all markup/art/examples; reviewed JS/CSS, existing type declarations and approved docs/license/metadata only. Do not invoke legacy neutral publisher or claim installed success from source fallback. School Bell is silent visual schedule; do not add audio playback. Sports and school models remain fictional, no actual bookings, scores, coaching or private attendance records.
+Preserve 25 source components and historical v0.1.0. Verified v0.1.1 candidate excludes six named-character runtimes and all markup/art/examples; reviewed JS/CSS, existing type declarations and approved docs/license/metadata only. Do not invoke legacy neutral publisher or claim installed success from source fallback. School Bell is silent visual schedule; do not add audio playback. Sports and school models remain fictional, no actual bookings, scores, coaching or private attendance records.
