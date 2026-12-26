@@ -6,7 +6,7 @@ The expected independent fixture result is Break; inspect `#summary` after nativ
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** for illustrated source, verify existing component WebP decode and actual scroll width. The proposed v0.1.1 software-only preview omits HTML and artwork, including neutral replacements; test compatible authorized consumer markup and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Native time input and text current period, active timetable rows, and disabled advance state.
+**Visual issue:** for illustrated source, verify existing component WebP decode and actual scroll width. The verified v0.1.1 software-only preview omits HTML and artwork, including neutral replacements; test compatible authorized consumer markup and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Native time input and text current period, active timetable rows, and disabled advance state.
 
 **Local export limit:** No real clock synchronization, audio bell, actual school timetable or alerts. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
 
