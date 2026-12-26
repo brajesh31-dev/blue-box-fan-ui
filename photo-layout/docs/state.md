@@ -12,6 +12,10 @@ Set caption Gym friends and Lilac, observe text Gym friends and border fill #765
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Caption text and border fill are the only mutable fields. No photo upload, file selection, image fetching or cropping is implemented. The SVG frame is existing decorative host vector markup, not a downloaded actual photograph; save serializes its current outerHTML and entered caption. No export or new rendering executed in this review.
+
 ### Input targets
 
 - `#text` — input ; declared attributes {"maxlength": "25", "value": "After school club"}
