@@ -6,7 +6,7 @@ The expected independent fixture result is IN; inspect `#call` after native even
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** for illustrated source, verify existing component WebP decode and actual scroll width. The proposed v0.1.1 software-only preview omits HTML and artwork, including neutral replacements; test compatible authorized consumer markup and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Native ranges and explicit IN/OUT text complement the model SVG; adjust each range with keyboard.
+**Visual issue:** for illustrated source, verify existing component WebP decode and actual scroll width. The verified v0.1.1 software-only preview omits HTML and artwork, including neutral replacements; test compatible authorized consumer markup and actual CSS geometry. Do not remove labels, disabled states or focus outlines just to fit a layout. Native ranges and explicit IN/OUT text complement the model SVG; adjust each range with keyboard.
 
 **Local export limit:** Decorative geometric classification only, not real line judging or coaching. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
 
