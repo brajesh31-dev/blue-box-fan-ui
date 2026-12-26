@@ -1,6 +1,6 @@
 # Shot Chart: keyboard and feedback review
 
-Zone buttons have stable accessible names and text counts; type selector and undo are native.
+Zone buttons have stable accessible names, but aria-label contains only the zone name and overrides visible made/attempt text as the accessible name. The type selector and Undo are native. Verify whether the user can discover per-zone counts with assistive technology; the aggregate #rate is visible text and does not automatically provide per-zone accessible metadata. Document a real barrier rather than claim the count is announced.
 
 Use native Tab/Shift+Tab and standard Enter/Space/button activation or arrow keys for native selects and ranges. Ensure focus rings, accessible names, status and disabled boundaries remain visible even with the illustration hidden. When a handler rebuilds dynamic nodes, track whether focus returns; do not claim universal focus retention.
 
