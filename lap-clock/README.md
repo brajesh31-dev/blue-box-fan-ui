@@ -2,7 +2,7 @@
 
 ![Original unofficial Lap Clock illustration](assets/lap-clock.webp)
 
-Run a reversible local elapsed-time stopwatch and record lap splits for fictional club event timing.
+Run a pausable local elapsed-time stopwatch and record lap splits for fictional club event timing.
 
 - [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
 - [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
@@ -11,6 +11,10 @@ Run a reversible local elapsed-time stopwatch and record lap splits for fictiona
 ## Actual local model
 
 Elapsed milliseconds use performance.now, accumulated on pause. Running start and pause states are separate; each lap stores cumulative time and rows report differences. Reset clears all.
+
+## Actual state boundary
+
+Clock uses performance.now accumulated elapsed time; Start resumes, Pause freezes elapsed, Lap stores cumulative values only while running, displayed rows subtract previous cumulative timestamp. Reset erases all recorded laps, no per-lap undo; document is pausable rather than reversible. A fixed 80ms text refresh interval remains scheduled while paused/reset and displays frozen time; browser throttling affects refresh, not a certified timer. No audio, alarms, real event timing or export.
 
 ## Worked practice
 
@@ -38,17 +42,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `lap-clock/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `lap-clock/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./lap-clock --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-lap-clock-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-lap-clock@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-lap-clock@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
