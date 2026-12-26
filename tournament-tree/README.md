@@ -12,6 +12,10 @@ Choose semifinal winners and then the fictional final champion; resetting a semi
 
 Two semifinal choices unlock final choices. A change to either semifinal invalidates the old final champion; selecting same winner keeps it.
 
+## Actual state boundary
+
+Only when both semis are chosen are final candidates rendered. Changing either choice clears prior champion; activating the same semifinal winner is a no-op and keeps champion. Reset clears both semifinals and final; no undo or bracket prediction. Named data preserved source-only.
+
 ## Worked practice
 
 Choose Taiki and Kyo, then Final Taiki to show CHAMPION Taiki. Change first semifinal to Riku to reopen bracket.
@@ -38,17 +42,13 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `tournament-tree/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `tournament-tree/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./tournament-tree --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-tournament-tree-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/bluebox-tournament-tree@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Exact source JS hardcodes named franchise semifinal identities. Held from v0.1.1 original-code-only preview. Existing illustrated source and historical v0.1.0 artifacts remain unchanged. No new v0.1.1 installation command for this held chapter. Preserve source identities and artwork without rewriting to evade the hold; public npm submission remains deferred.
