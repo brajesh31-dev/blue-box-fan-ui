@@ -10,4 +10,4 @@
 
 Include exact test command(s) and result. Do not include secrets or exploit details. Request review for the change; do not self-approve.
 
-For distribution review, preserve historical v0.1.0 and the 25-control source; identify six named-runtime source-only holds, strict proposed v0.1.1 allowlist, exact installed runtime evidence and deferred stage/publication status. No HTML/art/neutral placeholders/examples or audio playback in the new candidate.
+For distribution review, preserve historical v0.1.0 and the 25-control source; identify six named-runtime source-only holds, strict verified v0.1.1 allowlist, exact installed runtime evidence and deferred stage/publication status. No HTML/art/neutral placeholders/examples or audio playback in the new candidate.
