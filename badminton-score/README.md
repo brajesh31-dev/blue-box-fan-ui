@@ -12,6 +12,10 @@ Record a fictional simplified 21-point badminton game with deuce, 30-point cap a
 
 Two integer scores begin zero. A player wins at 21 with a two-point lead, or at 30 with any lead; both score buttons disable after a winner. History stores previous score pairs, not only event count.
 
+## Actual state boundary
+
+Normal scoring starts at zero and halts on first winner through native disabled buttons plus winner guard. At 20–20 extended play continues, and at 29–29 the next point reaches30 and wins. Reset clears scores and undo stack, not an undoable edit. Undo after win restores earlier pair and re-enables scoring. This named model stays source-only, not official rules certification or real competition.
+
 ## Worked practice
 
 Award Taiki 21 consecutive points, verify Taiki wins and disabled point buttons. Undo restores 20:0, then award a point to Visitor to show game in progress; separate test reaches deuce and 30:29.
@@ -56,17 +60,13 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `badminton-score/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `badminton-score/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./badminton-score --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-badminton-score-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/bluebox-badminton-score@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Exact source scoring JS identifies a named franchise player in winner output. Held from v0.1.1 original-code-only preview. Existing illustrated source and historical v0.1.0 artifacts remain unchanged. No new v0.1.1 installation command for this held chapter. Preserve source identities and artwork without rewriting to evade the hold; public npm submission remains deferred.
