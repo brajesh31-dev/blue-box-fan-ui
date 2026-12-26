@@ -1,6 +1,6 @@
 # Theme and design token overrides
 
-Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. Historical v0.1.0 used neutral geometry. Proposed v0.1.1 excludes markup and all art; supply compatible host-owned presentation.
+Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. Historical v0.1.0 used neutral geometry. Verified v0.1.1 excludes markup and all art; supply compatible host-owned presentation.
 
 ## Badminton Score
 
