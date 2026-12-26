@@ -12,6 +12,10 @@ Track one, two and three-point baskets by team and retain an inspectable event l
 
 An event array stores selected Home/Away and integer point values 1,2,3. Totals derive from event history; undo removes last event from either team.
 
+## Actual state boundary
+
+Summary counts basket entries, not points; Home/Away totals sum actual event values. Team selection applies only to future entries. Undo pops last event across both teams; Clear wipes history and is not undoable. No export, match record or scoring authority.
+
 ## Worked practice
 
 Click +3 Basket for Home, select Away then +2 Basket, inspect Home 3 and Away 2. Undo leaves Home 3 while Away returns zero.
@@ -38,17 +42,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `basketball-scorebook/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `basketball-scorebook/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./basketball-scorebook --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-basketball-scorebook-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-basketball-scorebook@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-basketball-scorebook@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
