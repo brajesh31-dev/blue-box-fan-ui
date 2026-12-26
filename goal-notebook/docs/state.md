@@ -12,6 +12,10 @@ Set target4 then plus for100% COMPLETE; plus disables. Minus gives75%; reset giv
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Target is rounded then clamped to 1–50 for the effective model; blank, zero or nonnumeric input maps to one. Existing done value clamps downward immediately when target decreases and is not restored by increasing target. The original input may still display an out-of-bounds value because the effective target is calculated separately. Plus and minus are disabled at boundaries but their handlers assume ordinary enabled use. Reset sets done to zero while keeping target.
+
 ### Input targets
 
 - `#target` — input number; declared attributes {"type": "number", "min": "1", "max": "50", "value": "12"}
