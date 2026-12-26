@@ -51,12 +51,12 @@ npm install --offline ./brajesh31-dev-bluebox-lap-clock-0.1.0.tgz --ignore-scrip
 
 ### Separate v0.1.1 distribution boundary
 
-Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+Historical v0.1.0 source and release/package records remain unchanged. The separate verified v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
 
-After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
+The verified v0.1.1 GitHub Packages install command, after registry authentication, is:
 
 ```sh
 npm install @brajesh31-dev/bluebox-lap-clock@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is not proof of current v0.1.1 availability. Public npm submission is deferred.
+GitHub Packages v0.1.1 availability is verified. Public npm submission is deferred.
