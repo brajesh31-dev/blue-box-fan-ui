@@ -1,6 +1,6 @@
 # Verification methods and honest evidence
 
-Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, neutral staged and built examples run real browser actions. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+Run static contract, security, document link and offline package checks independently. Use an available compatible integrity-locked development browser shell. Historical source, neutral and built-artifact tests differ from the proposed installed-runtime candidate. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
 
 ## Badminton Score
 
@@ -71,3 +71,8 @@ Initial notice id1, post increments monotonically with trimmed nonempty text. Se
 **Accessibility:** Native text/search fields, accessible Pin/Remove IDs and aria-pressed; count and readable notice text. Dynamic rows may change focus.
 
 **Boundary:** Fictional local notices only; no network posting or data persistence. Review [source guide](../notice-board/README.md), [fixture](../notice-board/examples/scenario.json) and [actual selector contract](../notice-board/API.md).
+
+
+## Deferred original-code verification
+
+Six named-character runtimes (Badminton Score, Court Positions, Doubles Pairing, Rally Sequence, Tournament Tree, Attendance Sheet) are source-only. Proposed v0.1.1 19 eligible original-code candidates and umbrella need audit of exact JS/CSS and existing type declarations, approved docs/license/metadata, no markup/art/neutral SVG/examples. Native actions must be tested from installed runtime paths, inspecting exact browser response bytes with separate authorized fixture HTML/art and rejecting source fallback. School Bell stays silent visual schedule. Historical v0.1.0 neutral tests do not establish candidate readiness; actual staging/registry submission deferred.
