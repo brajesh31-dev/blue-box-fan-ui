@@ -6,20 +6,14 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `rally-sequence/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `rally-sequence/examples/index.html` in that origin. For the historical illustrated v0.1.0 source checkout and archive, the original offline commands remain:
 
 ```sh
 npm pack ./rally-sequence --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-rally-sequence-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
-
-```sh
-npm install @brajesh31-dev/bluebox-rally-sequence@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+The historical illustrated v0.1.0 source and registry records remain unchanged. This component is held from the proposed separately reviewed v0.1.1 code-only release because franchise character names are in the original runtime itself. Removing raster illustrations alone does not resolve that boundary. No new registry command is offered; public npm submissions remain deferred.
 
 ### Real interaction integration
 
