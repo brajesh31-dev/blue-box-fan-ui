@@ -1,6 +1,6 @@
 # Threat model and scope
 
-Important boundaries are public static source, local data, browser origin, neutral archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
+Important boundaries are public static source, local data, browser origin, historical neutral archive, deferred strict candidate and publication authorization. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
 
 ## Badminton Score
 
@@ -71,3 +71,8 @@ Initial notice id1, post increments monotonically with trimmed nonempty text. Se
 **Accessibility:** Native text/search fields, accessible Pin/Remove IDs and aria-pressed; count and readable notice text. Dynamic rows may change focus.
 
 **Boundary:** Fictional local notices only; no network posting or data persistence. Review [source guide](../notice-board/README.md), [fixture](../notice-board/examples/scenario.json) and [actual selector contract](../notice-board/API.md).
+
+
+## Scope and privacy during distribution
+
+Named character records in six existing scripts are held from candidate artifacts; keep source/gallery unchanged. Exclude markup/art/examples and all held runtime. Verify exact original JS/CSS, reviewed declarations and installed browser provenance when separately authorized. Treat simulated school attendance, scores and visual schedules as fictional; never include real students or sensitive records in fixtures/issues. No audio operations, live booking, external service or actual registry publication occurs in this deferred stage.
