@@ -12,6 +12,10 @@ Allocate first three blocks to default Badminton, attempt Block4 (limit message)
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+A click on an occupied block clears it regardless of the currently chosen club. Clicking a vacant block at the selected club cap (three) writes status and returns; successful later operations and Reset do not explicitly clear that message. The number of remaining blocks is the authoritative local projection. Redraw recreates controls and does not restore keyboard focus. No real facility reservation or club authorization occurs.
+
 ### Input targets
 
 - `#club` — select ; options Badminton, Basketball
