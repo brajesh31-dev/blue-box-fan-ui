@@ -10,3 +10,7 @@
 ## 0.1.0 documentation and integration candidate
 
 Preserves all original 25 component runtime files and 26 illustrations. Adds independent manifests, real selectable fixture examples, static contracts, typed selectors, token references, detailed documentation and original-source-only neutral package pathway. No release or registry publication is claimed. Actual browser checks are required before deployment.
+
+## v0.1.1 — deferred proposed original-code-only edition
+
+Retain all 25 source controls and 26 original images, preserving historical v0.1.0 release and 26 public package versions unchanged. Hold six named-character controls (Badminton Score, Court Positions, Doubles Pairing, Rally Sequence, Tournament Tree, Attendance Sheet) source-only. Proposed candidate is 19 approved original JS/CSS runtimes and umbrella with existing audited declarations, code-focused docs/license/metadata; no HTML, art, neutral SVG/examples. School Bell remains silent visual schedule. No npm staging/submission or verified new publication.
