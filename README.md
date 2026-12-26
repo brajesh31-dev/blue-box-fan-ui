@@ -50,15 +50,18 @@ Open http://127.0.0.1:8080/ and select a chapter. Standalone component HTML can 
 
 The existing illustrated source has all 25 independent native controls and 26 original gallery illustrations. Its private manifests describe a full-source archive, not an original-code-only redistribution permission. Source inspection and gallery viewing remain separate from registry packages.
 
-The [historical public v0.1.0 release](https://github.com/brajesh31-dev/blue-box-fan-ui/releases/tag/v0.1.0) used neutral geometric SVG placeholders and HTML. All 25 standalone packages plus the umbrella were published at that version; the [historical publishing run](https://github.com/brajesh31-dev/blue-box-fan-ui/actions/runs/51743662480) verified archive integrity and public visibility was confirmed at publication. Preserve the tag, existing public versions and checksums. This recorded evidence does not prove proposed v0.1.1 publication.
+The [historical public v0.1.0 release](https://github.com/brajesh31-dev/blue-box-fan-ui/releases/tag/v0.1.0) used neutral geometric SVG placeholders and HTML. All 25 standalone packages plus the umbrella were published at that version; the [historical publishing run](https://github.com/brajesh31-dev/blue-box-fan-ui/actions/runs/51743662480) verified archive integrity and public visibility was confirmed at publication. Preserve the tag, existing public versions and checksums. This recorded evidence does not prove verified v0.1.1 publication.
 
-The deferred v0.1.1 candidate differs deliberately: reviewed original JS/CSS runtime, audited existing type-only declarations, approved code-focused docs/license and required metadata. No HTML, original artwork, replacement SVG, gallery or examples. Six controls remain source-only due to named franchise records in existing JS: **Badminton Score, Court Positions, Doubles Pairing, Rally Sequence, Tournament Tree, Attendance Sheet**. The remaining 19 controls plus umbrella (20 candidate artifacts) need exact content/rights review. All 25 source controls remain intact.
+The verified v0.1.1 candidate differs deliberately: reviewed original JS/CSS runtime, audited existing type-only declarations, approved code-focused docs/license and required metadata. No HTML, original artwork, replacement SVG, gallery or examples. Six controls remain source-only due to named franchise records in existing JS: **Badminton Score, Court Positions, Doubles Pairing, Rally Sequence, Tournament Tree, Attendance Sheet**. The remaining 19 eligible controls plus umbrella (20 GitHub artifacts) passed exact content/rights review. All 25 source controls remain intact.
 
-Actual npm staging, registry polling, login, submission and new publication are deferred. A future authorized reviewed local archive may be inspected and installed into a clean separate consumer with scripts disabled:
+Public npm staging, registry polling, login and submission remain deferred. All 20 new GitHub Packages v0.1.1 versions are verified. A downloaded reviewed release archive may be inspected and installed into a clean consumer with scripts disabled:
 
     npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
 
-This is a conditional local usage example, not an available file or instruction to stage a package now. [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release](docs/RELEASE.md) explain the distinction.
+Use the exact archive from the [verified inventory](docs/STAGING-INVENTORY.md). To install the verified GitHub umbrella with proper registry authentication:
+
+    npm install @brajesh31-dev/blue-box-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+ [Installation](docs/INSTALLATION.md), [package editions](docs/PACKAGES.md) and [release](docs/RELEASE.md) explain the distinction.
 
 ## Component catalog
 
@@ -113,7 +116,7 @@ Track one, two and three-point baskets by team and retain an inspectable event l
 
 [Standalone](basketball-scorebook/index.html) · [Complete guide](basketball-scorebook/README.md) · [Example](basketball-scorebook/examples/index.html) · [API](basketball-scorebook/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-basketball-scorebook@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-basketball-scorebook@0.1.1` (verified GitHub Packages).
 
 #### Shot Chart
 
@@ -123,7 +126,7 @@ Plot fictional made and missed basketball attempts into court zones; calculate z
 
 [Standalone](shot-chart/index.html) · [Complete guide](shot-chart/README.md) · [Example](shot-chart/examples/index.html) · [API](shot-chart/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-shot-chart@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-shot-chart@0.1.1` (verified GitHub Packages).
 
 #### Rally Sequence
 
@@ -143,7 +146,7 @@ Enter sample attempts and successful shots to show exact percentage with a live 
 
 [Standalone](shot-tally/index.html) · [Complete guide](shot-tally/README.md) · [Example](shot-tally/examples/index.html) · [API](shot-tally/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-shot-tally@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-shot-tally@0.1.1` (verified GitHub Packages).
 
 #### Match Comparison
 
@@ -153,7 +156,7 @@ Compare two fictional team score sequences side by side, with cumulative points 
 
 [Standalone](match-comparison/index.html) · [Complete guide](match-comparison/README.md) · [Example](match-comparison/examples/index.html) · [API](match-comparison/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-match-comparison@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-match-comparison@0.1.1` (verified GitHub Packages).
 
 ### Match logistics
 
@@ -165,7 +168,7 @@ Arrange a fair coin draw for fictional starting sides, keeping a reversible draw
 
 [Standalone](serve-draw/index.html) · [Complete guide](serve-draw/README.md) · [Example](serve-draw/examples/index.html) · [API](serve-draw/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-serve-draw@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-serve-draw@0.1.1` (verified GitHub Packages).
 
 #### Tournament Tree
 
@@ -197,7 +200,7 @@ Plot a fictional shuttle on a simplified court and classify the landing against 
 
 [Standalone](line-call/index.html) · [Complete guide](line-call/README.md) · [Example](line-call/examples/index.html) · [API](line-call/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-line-call@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-line-call@0.1.1` (verified GitHub Packages).
 
 #### Court Positions
 
@@ -219,7 +222,7 @@ Book fictional club sessions in a weekly grid, detecting duplicate slot reservat
 
 [Standalone](practice-calendar/index.html) · [Complete guide](practice-calendar/README.md) · [Example](practice-calendar/examples/index.html) · [API](practice-calendar/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-practice-calendar@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-practice-calendar@0.1.1` (verified GitHub Packages).
 
 #### Kit Check
 
@@ -229,7 +232,7 @@ Check a fictional club kit inventory before a match and export the checked list.
 
 [Standalone](kit-check/index.html) · [Complete guide](kit-check/README.md) · [Example](kit-check/examples/index.html) · [API](kit-check/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-kit-check@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-kit-check@0.1.1` (verified GitHub Packages).
 
 #### Lap Clock
 
@@ -239,7 +242,7 @@ Run a pausable local elapsed-time stopwatch and record lap splits for fictional 
 
 [Standalone](lap-clock/index.html) · [Complete guide](lap-clock/README.md) · [Example](lap-clock/examples/index.html) · [API](lap-clock/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-lap-clock@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-lap-clock@0.1.1` (verified GitHub Packages).
 
 #### Attendance Sheet
 
@@ -259,7 +262,7 @@ Allocate two model clubs across six court blocks with a limited block allowance 
 
 [Standalone](gym-allocation/index.html) · [Complete guide](gym-allocation/README.md) · [Example](gym-allocation/examples/index.html) · [API](gym-allocation/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-gym-allocation@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-gym-allocation@0.1.1` (verified GitHub Packages).
 
 #### Shuttle Stock
 
@@ -269,7 +272,7 @@ Manage sample shuttle stock as full tubes and loose units, with exact totals and
 
 [Standalone](shuttle-stock/index.html) · [Complete guide](shuttle-stock/README.md) · [Example](shuttle-stock/examples/index.html) · [API](shuttle-stock/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-shuttle-stock@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-shuttle-stock@0.1.1` (verified GitHub Packages).
 
 ### Design desk
 
@@ -281,7 +284,7 @@ Personalize and export a printable vector locker label with club, initials and n
 
 [Standalone](locker-label/index.html) · [Complete guide](locker-label/README.md) · [Example](locker-label/examples/index.html) · [API](locker-label/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-locker-label@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-locker-label@0.1.1` (verified GitHub Packages).
 
 #### Event Ticket
 
@@ -291,7 +294,7 @@ Customize a fictional school sports event admission ticket and download its prin
 
 [Standalone](event-ticket/index.html) · [Complete guide](event-ticket/README.md) · [Example](event-ticket/examples/index.html) · [API](event-ticket/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-event-ticket@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-event-ticket@0.1.1` (verified GitHub Packages).
 
 #### Jersey Studio
 
@@ -301,7 +304,7 @@ Personalize a fictional team jersey preview by color and number, then export the
 
 [Standalone](jersey-studio/index.html) · [Complete guide](jersey-studio/README.md) · [Example](jersey-studio/examples/index.html) · [API](jersey-studio/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-jersey-studio@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-jersey-studio@0.1.1` (verified GitHub Packages).
 
 #### Photo Layout
 
@@ -311,7 +314,7 @@ Create a fictional club photo-card layout with a live border, caption and actual
 
 [Standalone](photo-layout/index.html) · [Complete guide](photo-layout/README.md) · [Example](photo-layout/examples/index.html) · [API](photo-layout/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-photo-layout@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-photo-layout@0.1.1` (verified GitHub Packages).
 
 #### Club Poster
 
@@ -321,7 +324,7 @@ Compose a fictional club announcement using headline, alignment and accent color
 
 [Standalone](club-poster/index.html) · [Complete guide](club-poster/README.md) · [Example](club-poster/examples/index.html) · [API](club-poster/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-club-poster@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-club-poster@0.1.1` (verified GitHub Packages).
 
 ### School life
 
@@ -333,7 +336,7 @@ Move a simulated school clock and identify the class period or break from a fict
 
 [Standalone](school-bell/index.html) · [Complete guide](school-bell/README.md) · [Example](school-bell/examples/index.html) · [API](school-bell/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-school-bell@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-school-bell@0.1.1` (verified GitHub Packages).
 
 #### Goal Notebook
 
@@ -343,7 +346,7 @@ Set a fictional club notebook completion goal, add completed pages and visualize
 
 [Standalone](goal-notebook/index.html) · [Complete guide](goal-notebook/README.md) · [Example](goal-notebook/examples/index.html) · [API](goal-notebook/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-goal-notebook@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-goal-notebook@0.1.1` (verified GitHub Packages).
 
 #### Notice Board
 
@@ -353,7 +356,7 @@ Post and search fictional student club notices, pin important items, and remove 
 
 [Standalone](notice-board/index.html) · [Complete guide](notice-board/README.md) · [Example](notice-board/examples/index.html) · [API](notice-board/API.md)
 
-Proposed candidate identity: `@brajesh31-dev/bluebox-notice-board@0.1.1` (deferred).
+Verified GitHub preview: `@brajesh31-dev/bluebox-notice-board@0.1.1` (verified GitHub Packages).
 
 ## Practical integration and state ownership
 
@@ -417,13 +420,13 @@ The Pages build creates [sitemap.xml](https://brajesh31-dev.github.io/blue-box-f
 3. Check that the sitemap has the root and exactly one entry per catalog component, and open representative component URLs.
 4. Confirm browser, documentation, package, and security jobs passed before declaring the deployment updated.
 
-The historical neutral stage removed illustrated site metadata and substituted neutral decoration. The strict proposed v0.1.1 candidate has no gallery root, HTML, artwork, examples or SEO asset; preserve metadata in the original source only. Local packages need no search-index account, third-party tracker or external service. The repository About fields and topics use factual names and the live Pages URL; no search-engine submission or ranking claims are made. See [release instructions](docs/RELEASE.md) and [privacy notes](docs/PRIVACY.md).
+The historical neutral stage removed illustrated site metadata and substituted neutral decoration. The strict verified v0.1.1 candidate has no gallery root, HTML, artwork, examples or SEO asset; preserve metadata in the original source only. Local packages need no search-index account, third-party tracker or external service. The repository About fields and topics use factual names and the live Pages URL; no search-engine submission or ranking claims are made. See [release instructions](docs/RELEASE.md) and [privacy notes](docs/PRIVACY.md).
 
 ## Original-code consumer boundary
 
 The standalone native scripts do not expose framework imports, custom-element constructors or custom event detail APIs. Existing declaration files describe actual selector and fixture contracts, not exported runtime methods. A future approved original-code consumer must supply compatible host-owned markup and appropriately licensed visuals, maintain unique IDs and ensure stylesheet isolation. The source iframe is the existing independent-document model.
 
-Source-only held controls preserve their real interaction and rich documentation; they are not in the proposed package candidate because their existing named franchise records are outside its reviewed rights scope. No held runtime is copied into the candidate umbrella. School Bell is a silent visual schedule: it compares fictional time slots and displays state, never produces or plays a sound. The existing sports models are abstract local records and geometry, not coaching, official scores, actual booking, gambling or real school safety services.
+Source-only held controls preserve their real interaction and rich documentation; they are not in the verified package edition because their existing named franchise records are outside its reviewed rights scope. No held runtime is copied into the candidate umbrella. School Bell is a silent visual schedule: it compares fictional time slots and displays state, never produces or plays a sound. The existing sports models are abstract local records and geometry, not coaching, official scores, actual booking, gambling or real school safety services.
 
 ```mermaid
 flowchart LR
@@ -437,7 +440,7 @@ flowchart LR
   H[Source artwork] --> B
 ```
 
-For future authorized original-code verification, compare exact installed JS/CSS paths and bytes to approved source and retain existing audited declaration files. Use separately authorized compatible source markup/art as local browser fixtures outside the package; reject source-runtime fallback. Historical v0.1.0 neutral-art archive evidence, full illustrated source/browser verification and proposed v0.1.1 installed artifact checks remain separate. Actual npm staging and registry submission are deferred; no new publication is claimed.
+In the verified original-code gate, compare exact installed JS/CSS paths and bytes to approved source and retain existing audited declaration files. Use separately authorized compatible source markup/art as local browser fixtures outside the package; reject source-runtime fallback. Historical v0.1.0 neutral-art archive evidence, full illustrated source/browser verification and verified v0.1.1 installed artifact checks remain separate. Actual npm staging and registry submission are deferred; no new publication is claimed.
 
 ## Developer documentation
 
@@ -450,3 +453,7 @@ For future authorized original-code verification, compare exact installed JS/CSS
 ## Original-code archive preparation
 
 The 19 independently eligible original JS/CSS controls and exact audited existing type declarations passed original-code review. Six controls with named franchise identities remain in the illustrated source, excluded from the new code-only preview. Across three destination scopes, all 60 archives including umbrella variants installed offline with 342 exact original JS/CSS/type byte comparisons, 516 export resolutions and 123 deterministic replay files verified. See [source audit](tools/source-audit.json), [package editions](docs/PACKAGES.md), and [release process](docs/RELEASE.md). School Bell remains a silent visual timetable control; no audio is produced. Public npm submissions are deferred.
+
+## Verified v0.1.1 distribution
+
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 20 verified public GitHub Packages versions, 20 named releases, all 60 matched attachments and 40 offline-ready public npm scope archives not submitted. All 26 earlier v0.1.0 versions and the historical umbrella release remain intact. All 51 canonical live URLs passed.
