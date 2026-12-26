@@ -71,3 +71,7 @@ Initial notice id1, post increments monotonically with trimmed nonempty text. Se
 **Accessibility:** Native text/search fields, accessible Pin/Remove IDs and aria-pressed; count and readable notice text. Dynamic rows may change focus.
 
 **Boundary:** Fictional local notices only; no network posting or data persistence. Review [source guide](notice-board/README.md), [fixture](notice-board/examples/scenario.json) and [actual selector contract](notice-board/API.md).
+
+## Original-code consumer presentation
+
+Preserve source gallery visual context and real native controls. Historical v0.1.0 used neutral decoration; proposed v0.1.1 has no HTML/art/neutral SVG/examples and six named-character source-only holds. A host must provide compatible original markup and licensed artwork. School Bell is silent visual schedule. Do not alter source art or introduce media to satisfy code-only preparation.
