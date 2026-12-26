@@ -4,6 +4,8 @@ The original component owns a private browser closure. Its public boundary is th
 
 Sample intervals are half-open: time includes start, excludes end. Next moves to end of first period whose end exceeds current time. Outside all periods shows OFF TIMETABLE.
 
+**Input boundary:** The silent visual timetable has half-open intervals. Empty native time is coerced to zero by split/map/reduce; clock becomes blank and summary OFF TIMETABLE, Next remains enabled and jumps to first period end08:30 (not first period start). Earlier than first period behaves similarly; after final end13:00 Next disables. No audio bell, timer, notification or real school timetable.
+
 ### Observable baseline and scenario
 
 The [initial fixture](../tests/fixtures/initial-state.json) captures actual declared HTML attributes and the source model description. It is not a claim of a dynamically observed initial state. The [expected fixture](../tests/fixtures/expected-state.json) asserts the concrete sample target `#summary` and value Break.
