@@ -12,6 +12,10 @@ Arrange a fair coin draw for fictional starting sides, keeping a reversible draw
 
 A local byte from crypto.getRandomValues modulo two selects Home or Away; history stores drawn side. The outcome is intentionally nondeterministic; initial coin displays question mark.
 
+## Actual state boundary
+
+The local cryptographic random-byte parity mapping has two possible sides; both values are valid, and consecutive draws may repeat. Do not assert a particular side or promise independent audited fairness for real decisions. Undo pops the last result, Clear loses all history; no stake, bet, official draw or external action.
+
 ## Worked practice
 
 Draw once to observe one entry, undo returns zero and question mark. A fixture checks count, not a chosen random side.
@@ -36,17 +40,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `serve-draw/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `serve-draw/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./serve-draw --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-serve-draw-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-serve-draw@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-serve-draw@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
