@@ -12,6 +12,10 @@ Activate Taiki · Unmarked then Taiki · Present; tally 0 present · 1 absent. C
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Each roster button cycles unmarked → present → absent → unmarked. Reset reinstates unmarked for all five. Save is available at zero marked and emits the full fictional roster in fixed order, not just marked entries. Buttons are rebuilt after each transition without explicit focus restoration. Franchise names reside in the exact runtime, so it is held from the proposed code-only release. No real attendance service or CSV export executed.
+
 ### Input targets
 
 - `#reset` — button ; declared attributes {}
