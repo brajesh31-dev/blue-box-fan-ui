@@ -4,6 +4,8 @@ The original component owns a private browser closure. Its public boundary is th
 
 Elapsed milliseconds use performance.now, accumulated on pause. Running start and pause states are separate; each lap stores cumulative time and rows report differences. Reset clears all.
 
+**Interval and reset boundary:** Clock uses performance.now accumulated elapsed time; Start resumes, Pause freezes elapsed, Lap stores cumulative values only while running, displayed rows subtract previous cumulative timestamp. Reset erases all recorded laps, no per-lap undo; document is pausable rather than reversible. A fixed 80ms text refresh interval remains scheduled while paused/reset and displays frozen time; browser throttling affects refresh, not a certified timer. No audio, alarms, real event timing or export.
+
 ### Observable baseline and scenario
 
 The [initial fixture](../tests/fixtures/initial-state.json) captures actual declared HTML attributes and the source model description. It is not a claim of a dynamically observed initial state. The [expected fixture](../tests/fixtures/expected-state.json) asserts the concrete sample target `#summary` and value 1 LAPS.
