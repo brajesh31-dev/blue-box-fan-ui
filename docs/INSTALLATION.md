@@ -1,16 +1,40 @@
-# Installation, local and code-only editions
+# Installation and compatible consumer integration
 
-Use git clone, then serve the repository root over loopback HTTP. Open index.html in a browser or a component folder for standalone. Examples need same-origin HTTP for local fixture JSON. No account or runtime dependency needed.
+## Illustrated source
 
-Illustrated manifests are private to prevent accidental registry publication. Use npm pack with --offline --ignore-scripts and install the resulting local tgz. Independent package names are recorded in [catalog](../catalog.json) and each component guide. The [public code-only v0.1.0 release](https://github.com/brajesh31-dev/blue-box-fan-ui/releases/tag/v0.1.0) contains a neutral umbrella package and 25 independent packages. With your authorized GitHub Packages registry session:
+Obtain an authorized checkout and serve the repository root over loopback HTTP:
 
-```sh
-npm install @brajesh31-dev/blue-box-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-npm install @brajesh31-dev/bluebox-rally-sequence@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+    python3 -m http.server 8080 --bind 127.0.0.1
 
-The [package catalog](../catalog.json) gives the other exact scoped package names and versions. For local installation, use the explicit code-only `.tgz` release attachments and verify each checksum against SHA256SUMS before installation. Avoid the automatically generated repository source archives if you need the code-only edition. No public npm registry publishing.
+Open http://127.0.0.1:8080/. Select a chapter in the gallery or open its standalone document. Retain relative script, stylesheet and illustration files. Local example fixture JSON needs an HTTP origin; the underlying native control is independent of external services, account sign-in and npm production dependencies.
 
-The neutral staged package replaces original raster artwork with geometric SVG placeholders and retains software-only license exclusions. No anime artwork is conveyed. Preserve relative assets and no registry assumption.
+For example, open [Basketball Scorebook](../basketball-scorebook/index.html) and add an event to the fictional score ledger, inspect totals, then Undo. The local event array owns the current score; it is not a real competition feed. The existing [Badminton Score](../badminton-score/index.html) and other five held named-character controls remain usable in the illustrated source.
 
-See [release](RELEASE.md), [example](EXAMPLES.md), [testing](TESTING.md).
+## Prior edition versus proposed candidate
+
+Historical v0.1.0 release and 26 public package names used neutral geometry and HTML. Preserve the existing version/attachments exactly; historical package integrity/public visibility evidence concerns that version, not proposed v0.1.1.
+
+Deferred v0.1.1 includes approved original JS/CSS and audited existing type declarations plus code-focused docs/license/metadata; no HTML, art, neutral SVG, gallery, examples or held named runtime. Six named-character controls are source-only; 19 technical candidates plus umbrella require exact review. School Bell is silent visual schedule UI, not playback.
+
+Only when a separately authorized, reviewed local artifact exists, install its actual local file into a clean consumer with scripts disabled:
+
+    npm install --offline --ignore-scripts /path/to/reviewed-code-only-archive.tgz
+
+This is a conditional placeholder, not an available archive or registry endpoint. Do not authenticate, poll or attempt a public npm submission during deferred preparation.
+
+## Compatible consumer integration
+
+The authored scripts are native document-level IIFEs and rely on specific input/output IDs. They are not framework imports, exported mount factories or CustomEvent APIs. Read the actual HTML and declarations to build compatible host-owned markup. Load each JS after its native markup exists and review stylesheet scope/ID collisions. An isolated document is the existing independent-instance model.
+
+Candidate archives contain no runnable illustrated HTML or replacement images. Supply original or properly licensed host art separately. Do not copy held named runtime or fan art into a candidate package. Test with authorized local fixture markup outside the artifact; serve installed JS/CSS through actual installed package paths, verify response bytes against approved source and exercise native state. A source pass or source-runtime fallback cannot prove an installed artifact worked.
+
+## Troubleshooting
+
+- Blank gallery: inspect local server root, relative chapter, CSS/JS and WebP paths.
+- Example fixture failure: use HTTP and verify local scenario path and actual selector.
+- Native control doesn't update in a host: check required IDs, input/change/click semantics, disabled states and script timing.
+- New candidate lacks artwork or standalone entry: expected; host is responsible for compatible markup/presentation.
+- Proposed registry identity cannot install: candidate is deferred and publication unverified; use authorized source, not unapproved login or registry polling.
+- School Bell sounds absent: expected. It is a local silent visual schedule, not audio.
+
+Use fictional sample data only. Do not include actual attendance records, student names, scores, injuries or private team schedules in issues. Browser development tooling is separate and locked; when unavailable, report pending browser verification. See [packages](PACKAGES.md), [testing](TESTING.md), [architecture](ARCHITECTURE.md) and [examples](EXAMPLES.md).
