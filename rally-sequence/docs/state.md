@@ -12,6 +12,10 @@ Choose Clear then Drop; second row says Visitor · Drop. Undo leaves a single Ta
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Reset empties the sequence, whereas Undo removes the latest item only and is disabled when empty. Save is available even for an empty list, serializes the current ordered array and assigns the alternating player label again from its index. It is no recording, match scoring or coaching service. The actual runtime contains a named franchise character, so this source panel is held from the proposed new code-only release.
+
 ### Input targets
 
 - `#undo` — button ; declared attributes {}
