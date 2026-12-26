@@ -91,3 +91,8 @@ Initial notice id1, post increments monotonically with trimmed nonempty text. Se
 **Accessibility:** Native text/search fields, accessible Pin/Remove IDs and aria-pressed; count and readable notice text. Dynamic rows may change focus.
 
 **Boundary:** Fictional local notices only; no network posting or data persistence. Review [source guide](../notice-board/README.md), [fixture](../notice-board/examples/scenario.json) and [actual selector contract](../notice-board/API.md).
+
+
+## Original-code consumer boundary
+
+Source-side types describe real selectors and fixtures, not runtime exports or custom event APIs. Six named-character controls remain source-only, while proposed other 19 native candidate runtimes have no HTML or art. A host supplies compatible markup and assets with unique native IDs. Source fixture markup is separate from candidate contents and installed-byte provenance must be verified independently. School Bell is silent visual scheduling UI.
