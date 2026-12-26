@@ -12,6 +12,10 @@ Set title Welcome team and alignment center; heading text Welcome team, CSS cent
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The constant POSTER PREVIEW summary is not a readiness check; empty title/message still render. Save calls draw again and serializes exactly title, body, align and accent, not a PNG/SVG or published notice. CSS text alignment and background change independently; review contrast after palette changes. Keep private or protected text out of demonstrations; no export executed.
+
 ### Input targets
 
 - `#title` — input ; declared attributes {"maxlength": "45", "value": "Friendly match"}
