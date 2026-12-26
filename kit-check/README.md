@@ -12,6 +12,10 @@ Check a fictional club kit inventory before a match and export the checked list.
 
 Five fixed item names form a set of selected values. Check all replaces set; Uncheck all clears it. Export contains ordered fixed item names and per-item checked booleans.
 
+## Actual state boundary
+
+The checklist is five fixed names and a selected Set. Native checkbox change redraws all rows, potentially replacing the active element; check keyboard focus. Check all/clear update count and progress. The explicit kit.json download includes all five names with checked booleans in declared order (not only selected). No equipment or safety certification.
+
 ## Worked practice
 
 Check Racket and read 1/5 CHECKED. Export checks Racket true; uncheck all returns zero. Check all gives five.
@@ -36,17 +40,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `kit-check/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `kit-check/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./kit-check --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-kit-check-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-kit-check@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-kit-check@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
