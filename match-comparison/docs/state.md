@@ -12,6 +12,10 @@ Default Home +5; Swap teams gives Away +5. Set Home oops to inspect Enter 1–12
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Each independent list must have 1–12 comma tokens, each trimmed and matched against decimal digits with numeric value 0–100. Different list lengths are accepted; empty tokens are not. Invalid input clears the graph and sets the margin prompt but leaves the constant POINT TOTALS summary unchanged. Bar widths divide by maximum of the two sums and one, not a percent of combined points. These numbers are fictional arithmetic, not match odds, a winner prediction or betting guidance.
+
 ### Input targets
 
 - `#home` — input ; declared attributes {"value": "12,18,17"}
