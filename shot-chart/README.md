@@ -12,6 +12,10 @@ Plot fictional made and missed basketball attempts into court zones; calculate z
 
 Attempt history stores one of six fixed zones and current Made/Missed selection. Zone counters and overall rate derive from array; undo removes last attempt.
 
+## Actual state boundary
+
+Each zone button records a selected Made/Missed attempt, counter rendered made/total while aria-label is only zone name (accessible name may not include visible count). Aggregate rate has one decimal only when attempts exist; empty displays 0/0 made. Undo pops latest attempt; no clear action. Local shot-chart.json contains all ordered {zone,kind} objects, not aggregate stats; no actual athlete tracking.
+
 ## Worked practice
 
 Click Paint at Made, change to Missed then click Paint again; output becomes 1/2 made · 50.0%. Undo gives 1/1 made · 100.0%.
@@ -38,17 +42,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `shot-chart/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `shot-chart/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./shot-chart --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-shot-chart-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-shot-chart@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-shot-chart@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
