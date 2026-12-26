@@ -74,4 +74,4 @@ Initial notice id1, post increments monotonically with trimmed nonempty text. Se
 
 ## Original-code consumer presentation
 
-Preserve source gallery visual context and real native controls. Historical v0.1.0 used neutral decoration; proposed v0.1.1 has no HTML/art/neutral SVG/examples and six named-character source-only holds. A host must provide compatible original markup and licensed artwork. School Bell is silent visual schedule. Do not alter source art or introduce media to satisfy code-only preparation.
+Preserve source gallery visual context and real native controls. Historical v0.1.0 used neutral decoration; verified v0.1.1 has no HTML/art/neutral SVG/examples and six named-character source-only holds. A host must provide compatible original markup and licensed artwork. School Bell is silent visual schedule. Do not alter source art or introduce media to satisfy code-only preparation.
