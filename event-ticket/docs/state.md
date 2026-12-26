@@ -12,6 +12,10 @@ Enter Blue Match and choose B02; SVG seat text B02; title changes independently 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The date output mirrors the native ISO date string. Empty title or date is copied as empty text; the constant FICTIONAL PASS summary does not certify valid event information. Export serializes the current host SVG outerHTML, including any entered text and host geometry, not the surrounding raster artwork. It is a locally drawn fictional pass, not admission, purchase, booking, or a valid travel or event document. No export executed in this review.
+
 ### Input targets
 
 - `#title` — input ; declared attributes {"value": "Gym Festival", "maxlength": "16"}
