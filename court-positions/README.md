@@ -12,6 +12,10 @@ Choose a model player and move their marker among nine labeled court cells; prev
 
 Taiki begins cell1 and Kyo cell9. Selected player may move to open cell or own cell; overlap rejected. Swap exchanges positions.
 
+## Actual state boundary
+
+Selected player may move to their own position (no change) or an open cell. Occupied other cell rejected; Swap explicitly exchanges both positions. A prior overlap rejection status can persist after accepted move or reset. Nine buttons are rebuilt, so focus may change. Named data held source-only; no actual coaching or positioning service.
+
 ## Worked practice
 
 Select default Taiki, activate Cell 5 Open, inspect fifth button text Taiki. Swap and fifth becomes Kyo; Reset restores endpoints.
@@ -36,17 +40,13 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `court-positions/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `court-positions/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./court-positions --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-court-positions-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
 
-```sh
-npm install @brajesh31-dev/bluebox-court-positions@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+Exact source JS embeds named franchise identities in its position model and swap paths. Held from v0.1.1 original-code-only preview. Existing illustrated source and historical v0.1.0 artifacts remain unchanged. No new v0.1.1 installation command for this held chapter. Preserve source identities and artwork without rewriting to evade the hold; public npm submission remains deferred.
