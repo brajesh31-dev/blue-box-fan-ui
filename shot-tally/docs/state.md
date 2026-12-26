@@ -12,6 +12,10 @@ Default20 attempts12 made gives60.0%; set made25 to see Invalid. Reset restores 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Both native numeric field strings must be nonempty; invalid entries reset the fill width to zero, set percentage to Invalid and show an explanatory ratio, but do not rewrite #summary. Therefore SAMPLE RECORD alone does not establish current validity. Zero attempts with zero made is valid and displays an em dash rather than a mathematical percentage. The figure is an arithmetic fictional sample, not athletic performance assessment.
+
 ### Input targets
 
 - `#attempts` — input number; declared attributes {"type": "number", "min": "0", "max": "1000", "value": "20"}
