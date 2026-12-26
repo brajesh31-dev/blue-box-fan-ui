@@ -15,3 +15,7 @@ Describe the affected component or workflow, exact revision, browser/version, im
 The site consists of static HTML, CSS and browser JavaScript with no production npm dependencies. Tests install a pinned development browser runtime. Local UI samples are not intended for confidential records. Features that intentionally create local downloads are not uploads. Do not run untrusted modifications or use the test runner to browse arbitrary external pages.
 
 Security checks are a layer of defense, not an assurance of absence of vulnerabilities. See [threat model](docs/THREAT_MODEL.md) and [dependency maintenance](docs/DEPENDENCIES.md).
+
+## Candidate-specific integrity
+
+Historical v0.1.0 release/package versions remain intact. Hold Badminton Score, Court Positions, Doubles Pairing, Rally Sequence, Tournament Tree and Attendance Sheet from proposed code-only archives because of named character runtime. Exclude HTML, source/neutral art, examples and held content. Future candidate verification compares reviewed original JS/CSS and existing declarations, exact installed paths and bytes. Actual npm staging/polling/submission deferred; no legacy publisher. Keep actual school records and private score/health data out of reports.
