@@ -12,6 +12,10 @@ Plot a fictional shuttle on a simplified court and classify the landing against 
 
 Range values set a dot coordinate; the sample rectangle includes x45–255 and y30–210 inclusive. The on-line button sets 45,120, which is IN.
 
+## Actual state boundary
+
+The simplified model uses inclusive coordinate rectangle x45..255 and y30..210, not actual court dimensions, camera data or judgment. Each range updates dot cx/cy immediately. Place on line fixes x45/y120 and IN; the summary is the coordinate pair, while #call is actual classification. No ball tracking or export.
+
 ## Worked practice
 
 Move x to 20 to show OUT, then Place on line to show IN. The marker x coordinate is 45 and y120.
@@ -37,17 +41,21 @@ Serve the entire edition using a local HTTP server:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open `line-call/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+Open `line-call/examples/index.html` in that origin. To pack from an illustrated source checkout and install the historical local source archive offline (not the new code-only preview):
 
 ```sh
 npm pack ./line-call --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-bluebox-line-call-0.1.0.tgz --ignore-scripts
 ```
 
-After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+### Separate v0.1.1 distribution boundary
+
+Historical v0.1.0 source and release/package records remain unchanged. The separate planned v0.1.1 preview contains exact eligible original JS/CSS and vetted existing type-only DOM declarations, package metadata and original-software notices. It omits HTML, source illustrations, neutral SVG replacements, examples and named fixtures. Consumers supply compatible authorized markup; declarations describe native selectors, not runtime module exports.
+
+After actual verified v0.1.1 GitHub Packages publication/visibility and registry authentication, use this conditional coordinate:
 
 ```sh
-npm install @brajesh31-dev/bluebox-line-call@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/bluebox-line-call@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original fan-inspired WebP, while the software license exclusion remains.
+This is not proof of current v0.1.1 availability. Public npm submission is deferred.
