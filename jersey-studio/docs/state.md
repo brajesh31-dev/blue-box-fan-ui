@@ -12,6 +12,10 @@ Set number24 and navy color; number displays24, shirt fill #153451; export conta
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The numeric field is rounded, bounded 0–99 and defaults to zero when blank; displayed SVG number may differ from the unnormalized native input. Initials use textContent without uppercase conversion or nonempty requirement. Markup maxlength restricts normal input. Save serializes the current original host SVG, not clothing manufacture or official merchandise; no SVG exported in this review.
+
 ### Input targets
 
 - `#initial` — input ; declared attributes {"maxlength": "5", "value": "BB"}
